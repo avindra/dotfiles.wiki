@@ -1,10 +1,4 @@
-# Intro
-
-There is a hierarchy of steps you want to take, depending on what part of the configuration you changed. These types of rules can be codified-- for example, you can create a script in your vimrc to automatically execute the necessary command after saving a file. Well, in reality, it isn't always that easy, especially when you want to make dramatic changes.
-
-Anyway, here is a small guide I hope you find helpful.
-
-## Restarting after a change
+## What level to restart after changing code
 
 There are two levels you can do this at. For a "light" restart, just run `i3-msg reload`. This mostly works for your configuration changes. If it doesn't, you can do `i3-msg restart` for a full blown restart of the window manager.
 
