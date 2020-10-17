@@ -1,5 +1,7 @@
 `dir` is a custom shell command for Bash that changes to a target directory.
 
+## Configuration
+
 The data structure is an associative array (i.e., hash/map) [requires Bash 4](https://stackoverflow.com/a/3467959/270302), and therefore MacOS users are advised to install the latest Bash from homebrew.
 
 The config is at `~/.config/dir/list`.
@@ -19,3 +21,7 @@ folders=( \
 )
 
 ```
+
+## Implementation
+
+`folders` is sourced in, and is referenced in order to generate a directory picker, powered by [fzf](https://github.com/junegunn/fzf), which has good pipelining support.
