@@ -8,6 +8,7 @@ The terminal I use is [rxvt-unicode](https://wiki.archlinux.org/index.php/rxvt-u
  * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term): cool effects for archival purposes. is not the practical choice
  * [hyper](https://github.com/vercel/hyper): JavaScript terminals. Disclosure: I last used version 2 or 1
  * [xterm](https://en.wikipedia.org/wiki/Xterm): been around forever, works great
+ * [xfce4-terminal](https://wiki.archlinux.org/index.php/Xfce#Terminal_color_themes_or_palettes): Graphical driven config with good support for theming
 
 ## Windows
 
