@@ -1,4 +1,4 @@
-The terminal I use is [rxvt-unicode](https://wiki.archlinux.org/index.php/rxvt-unicode). It has a daemon mode which is included in `.xinitrc`. Client windows attach to the daemon, which results in much less memory usage overall.
+The terminal I use is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html). It has a daemon mode which is included in `.xinitrc`. Client windows attach to the daemon, which results in much less memory usage overall.
 
 [alacritty](https://github.com/alacritty/alacritty) is one to keep an eye on, and I may use it if the memory requirements and some form of IPC for multiple terminals is implemented.
 
