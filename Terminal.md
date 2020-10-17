@@ -14,4 +14,4 @@ The terminal I use is [rxvt-unicode](https://wiki.archlinux.org/index.php/rxvt-u
 If you must use Windows, there are a few programs that you should add. WSL, as of it's WSL "2" implementation, is tolerable if your CPU supports virtualization.
 
  * [SuperPutty](https://github.com/jimradford/superputty) with a little bit of puTTy setting tweaking, it is the ultimate for the `ssh` connected terminal users. 
- * [ConEmu](https://github.com/Maximus5/ConEmu) (and derivatives) are essential for a good console experience on Windows
+ * [cmder](https://cmder.net/) (and its base [ConEmu](https://github.com/Maximus5/ConEmu)) are essential for a good console experience on Windows
