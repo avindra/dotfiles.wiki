@@ -8,3 +8,4 @@ The terminal I use is [rxvt-unicode](https://wiki.archlinux.org/index.php/rxvt-u
  * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term): great effects, not the practical choice
  * [hyper](https://github.com/vercel/hyper): JavaScript terminals. Disclosure: I last used version 2 or 1
  * [xterm](https://en.wikipedia.org/wiki/Xterm): been around forever, works great
+ * [ConEmu](https://github.com/Maximus5/ConEmu) (and derivatives) are essential for a good console experience on Windows
