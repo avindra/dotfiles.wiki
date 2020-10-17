@@ -24,4 +24,4 @@ folders=( \
 
 ## Implementation
 
-`folders` is sourced in, and is referenced in order to generate a directory picker, powered by [fzf](https://github.com/junegunn/fzf), which has good pipelining support.
+`folders` is sourced in, and is referenced by the shell function `dir` in order to generate a directory picker, powered by [fzf](https://github.com/junegunn/fzf), which has good pipelining support. Changing the current directory is generally a concern of the shell, and thus `dir` is implemented as a shell function.
