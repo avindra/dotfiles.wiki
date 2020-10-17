@@ -2,7 +2,7 @@ The terminal I use is [rxvt-unicode](https://wiki.archlinux.org/index.php/rxvt-u
 
 [alacritty](https://github.com/alacritty/alacritty) is one to keep an eye on, and I may use it if the memory requirements and some form of IPC for multiple terminals is implemented.
 
-== Other terminal emulators I like ==
+## Other terminal emulators I like
 
  * [LXterminal](https://wiki.lxde.org/en/LXTerminal): good feature set, very configurable (with graphical menus).
  * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term): great effects, not the practical choice
