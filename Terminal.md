@@ -9,6 +9,7 @@ The terminal I use is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode
  * [hyper](https://github.com/vercel/hyper): JavaScript terminals. Disclosure: I last used version 2 or 1
  * [xterm](https://en.wikipedia.org/wiki/Xterm): been around forever, works great
  * [xfce4-terminal](https://wiki.archlinux.org/index.php/Xfce#Terminal_color_themes_or_palettes): Graphical driven config with good support for theming
+ * [iTerm2](https://www.iterm2.com/) (_for MacOS_): essential replacement for vanilla MacOS Terminal 
 
 ## Windows
 
