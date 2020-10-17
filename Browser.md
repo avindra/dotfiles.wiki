@@ -11,3 +11,5 @@ Firefox
 Userscripts are a lesser known feature that grants super powers to the otherwise ordinary web user.
 
  * [TamperMonkey](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/) is an excellent userscript manager for Firefox. It also runs on Chrome (incidentally; it was created as a port of Greasemonkey to the Chrome Web Store).
+ * Primarily, write your own scripts to change interfaces to better suit your use
+ * Find scripts on [OpenUserJS](https://openuserjs.org/) or [Greasy Fork](https://greasyfork.org/en/scripts) (important: review code before installing)
