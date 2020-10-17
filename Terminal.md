@@ -11,8 +11,10 @@ The terminal I use is [rxvt-unicode](https://wiki.archlinux.org/index.php/rxvt-u
 
 ## Windows
 
-If you must use Windows, there are a few programs that you should add. WSL, as of it's WSL "2" implementation, is tolerable if your CPU supports virtualization.
+If you must use Windows, there are a few programs that you should add:
 
  * [git for windows](https://github.com/git-for-windows/git/releases/latest) source of coreutils and the core POSIX environment
  * [SuperPutty](https://github.com/jimradford/superputty) with a little bit of puTTy setting tweaking, it is the ultimate for the `ssh` connected terminal users. 
  * [cmder](https://cmder.net/) (and its base [ConEmu](https://github.com/Maximus5/ConEmu)) are essential for a good console experience on Windows
+
+Alternatively, you can live inside of a WSL environment if your CPU supports virtualization (i.e., use the normal environment with WSL as an intermediate in the substrate, and project it onto [VcXsrv](https://sourceforge.net/projects/vcxsrv/) or comparable). Lastly, you might opt for WSL 1 and an outdated patchset of Windows 10, as the first WSL implementation operated entirely on the level of syscalls, which was a much more subtle approach that Microsoft has now abandoned.
