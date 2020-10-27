@@ -3,7 +3,7 @@
 As an openSUSE user, I use `zypper` to install packages.
 
 ```bash
-zypper --no-refresh install --no-recommends feh rofi \
+$ zypper --no-refresh install --no-recommends feh rofi \
   lightdm picom i3-gaps i3status \
   xlockmore scrot dunst \
   playerctl \
@@ -15,8 +15,10 @@ zypper --no-refresh install --no-recommends feh rofi \
 
 I assume Python is on the system, and so you run:
 
-```
-# pywal is an "auto-ricer" that creates the color scheme from the background image.
-# bumblebee-status is used for a status bar
-pip install --user pywal bumblebee-status
+```bash
+$ pip install --user \
+ pywal \
+ # pywal is an "auto-ricer" that provides generated color schemes given an input image
+ bumblebee-status
+ # bumblebee-status is used for the taskbar
 ```
