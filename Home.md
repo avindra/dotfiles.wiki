@@ -8,7 +8,7 @@ See the sidebar for information about this desktop environment.
 
 ## Cold boot (with Docker daemon running)
 
-Docker accounts for ~160MB with `dockerd` and `dockercontainerd`. Disabling docker can lead to an even less resource-heavy environment. 
+Docker accounts for ~160MB with `dockerd` and `docker-containerd`. Disabling docker can lead to an even less resource-heavy environment. 
 
 ![Cold boot stats](https://i.imgur.com/CZyI9gQ.jpg)
 
