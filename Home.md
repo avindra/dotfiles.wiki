@@ -6,6 +6,13 @@ See the sidebar for information about this desktop environment.
 
 # Screenshots
 
-## With the taskbar toggled on
+## Cold boot (with Docker daemon running)
+
+Docker accounts for ~160MB with `dockerd` and `dockercontainerd`. Disabling docker can lead to an even less resource-heavy environment. 
+
+![Cold boot stats](https://i.imgur.com/CZyI9gQ.jpg)
+
+
+## Taskbar toggled on (F12)
 
 ![Oct 2020](https://i.imgur.com/ULQ6f0m.jpg)
