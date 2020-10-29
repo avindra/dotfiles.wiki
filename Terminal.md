@@ -11,7 +11,7 @@ The terminal I use is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode
  * [xterm](https://en.wikipedia.org/wiki/Xterm): been around forever, works great
  * [xfce4-terminal](https://wiki.archlinux.org/index.php/Xfce#Terminal_color_themes_or_palettes): Graphical driven config with good support for theming
  * [iTerm2](https://www.iterm2.com/) (_for MacOS_): essential replacement for vanilla MacOS Terminal
- * [xiate](https://www.uninformativ.de/git/xiate/file/README.html): minimal term with good feature set
+ * [xiate](https://www.uninformativ.de/git/xiate/file/README.html): minimal term with good feature set (uses gtk3, vte)
 
 Additionally, there are some exciting new terminal emulators under development that run on GPU:
 
