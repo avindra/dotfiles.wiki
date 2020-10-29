@@ -1,5 +1,7 @@
 `dir` is a custom shell command for Bash that changes to a target directory.
 
+Some systems choose to map `dir` to `ls` as a convenience for DOS users; in these cases, the DOS alias is removed for the sake of the new function.
+
 ## Configuration
 
 The data structure is an associative array (i.e., hash/map) [requires Bash 4](https://stackoverflow.com/a/3467959/270302), and therefore MacOS users are advised to install the latest Bash from homebrew.
