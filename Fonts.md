@@ -6,6 +6,10 @@ To reload the font cache, run `fc-cache -fv`.
 
 # Required fonts
 
- * [Inconsolata](https://fonts.google.com/specimen/Inconsolata)
- * [Noto](https://github.com/googlefonts/noto-emoji)
+ * [Source Code Pro](https://github.com/adobe-fonts/source-code-pro)
+ * [Victor Mono](https://rubjo.github.io/victor-mono/) for readyonly text
+ * [Noto](https://github.com/googlefonts/noto-emoji) for emoji
 
+# Fonts I like but no longer use
+
+ * [Inconsolata](https://fonts.google.com/specimen/Inconsolata)
