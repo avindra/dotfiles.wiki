@@ -1,4 +1,7 @@
-The terminal I use is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html). It has a daemon mode which is included in `.xinitrc`. Client windows attach to the daemon, which results in much less memory usage overall. One of the weak points of urxvt is that emojis do not render in their usual artistic flavorings, but there is some basic support for rendering the shapes.
+The terminal I use is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html). It has a daemon mode which is included in `.xinitrc`. Client windows attach to the daemon, which results in much less memory usage overall. One of key weaknesses of urxvt is around fonts:
+
+ * emojis do not render in their usual artistic flavorings, but there is some basic support for rendering the shapes.
+ * a number of fonts are not usable, but you can eventually find one that works
 
 [alacritty](https://github.com/alacritty/alacritty) is one to keep an eye on, and I may use it if the memory requirements and some form of IPC for multiple terminals is implemented.
 
