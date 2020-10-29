@@ -3,7 +3,7 @@ The terminal I use is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode
  * emojis do not render in their usual artistic flavorings, but there is some basic support for rendering the shapes.
  * a number of fonts are not usable, but you can eventually find one that works
 
-[alacritty](https://github.com/alacritty/alacritty) is one to keep an eye on, and I may use it if the memory requirements and some form of IPC for multiple terminals is implemented.
+[alacritty](https://github.com/alacritty/alacritty) is one to keep an eye on, and I may use it if the memory requirements are reduced and some form of IPC for multiple terminals is implemented.
 
 ## Other terminal emulators I like
 
