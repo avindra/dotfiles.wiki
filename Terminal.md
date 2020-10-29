@@ -3,8 +3,6 @@ The terminal I use is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode
  * emojis do not render in their usual artistic flavorings, but there is some basic support for rendering the shapes.
  * a number of fonts are not usable, but you can eventually find one that works
 
-[alacritty](https://github.com/alacritty/alacritty) is one to keep an eye on, and I may use it if the memory requirements are reduced and some form of IPC for multiple terminals is implemented.
-
 ## Other terminal emulators I like
 
  * [LXterminal](https://wiki.lxde.org/en/LXTerminal): good feature set, very configurable (with graphical menus).
@@ -12,7 +10,15 @@ The terminal I use is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode
  * [hyper](https://github.com/vercel/hyper): JavaScript terminals. Disclosure: I last used version 2 or 1
  * [xterm](https://en.wikipedia.org/wiki/Xterm): been around forever, works great
  * [xfce4-terminal](https://wiki.archlinux.org/index.php/Xfce#Terminal_color_themes_or_palettes): Graphical driven config with good support for theming
- * [iTerm2](https://www.iterm2.com/) (_for MacOS_): essential replacement for vanilla MacOS Terminal 
+ * [iTerm2](https://www.iterm2.com/) (_for MacOS_): essential replacement for vanilla MacOS Terminal
+ * [xiate](https://www.uninformativ.de/git/xiate/file/README.html): minimal term with good feature set
+
+Additionally, there are some exciting new terminal emulators under development that run on GPU:
+
+ * [kitty](https://github.com/kovidgoyal/kitty): GPU terminal written in Python+C 
+ * [alacritty](https://github.com/alacritty/alacritty): GPU based term written in Rust
+
+I have tried both and are too RAM heavy for my liking (close to 100MB for each instance), but maybe users who only have a single Terminal available at a time would benefit from using it.
 
 ## Windows
 
