@@ -10,6 +10,8 @@ See the sidebar for information about this desktop environment.
 
 Docker accounts for ~160MB with `dockerd` and `docker-containerd`. Disabling docker can lead to an even less resource-heavy environment. 
 
+Note: the disk was running out of space, so the hard drive indicator automatically becomes visible (hidden by default).
+
 ![Cold boot stats](https://i.imgur.com/CZyI9gQ.jpg)
 
 
