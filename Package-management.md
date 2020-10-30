@@ -3,9 +3,10 @@
 As an openSUSE user, I use `zypper` to install packages.
 
 ```bash
-$ zypper --no-refresh install --no-recommends feh fzf rofi \
-  lightdm picom i3-gaps i3status \
-  xlockmore scrot dunst \
+$ zypper --no-refresh install --no-recommends feh fzf \
+  rofi scrot dunst \
+  lightdm picom i3-gaps i3status rxvt-unicode \
+  xlockmore \
   playerctl \
 # Got vim fingers?
   ranger neovim
