@@ -11,3 +11,11 @@ As an interface for the shell, Bash is a good practical choice as it is covers a
 ## Future of shell interfaces
 
 I am nevertheless keen on trying new shells as they are being developed, such as the [Fish shell](https://en.wikipedia.org/wiki/Fish_(Unix_shell)), which is a ground-up implementation that takes a hard left turn away from a stringent POSIX shell definition.
+
+[`randomVideo`](https://github.com/avindra/dotfiles/blob/src/bin/randomVideo) is implemented using the fish shell. It optionally takes two arguments.
+
+Usage: `randomVideo $width [$height]`
+
+If height is not specified, it defaults to the width (i.e., the aspect ratio is square (that is, `1:1`)).
+
+The idea is to take bits from `/dev/urandom` (`/dev/random` should be an option) and shove it into a video player. Incidentally, what you see when you do that resembles static noise.
