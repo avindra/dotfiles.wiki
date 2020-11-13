@@ -12,7 +12,7 @@ As an interface for the shell, Bash is a good practical choice as it is covers a
 
 I am nevertheless keen on trying new shells as they are being developed, such as the [Fish shell](https://en.wikipedia.org/wiki/Fish_(Unix_shell)), which is a ground-up implementation that takes a hard left turn away from a stringent POSIX shell definition.
 
-[`randomVideo`](https://github.com/avindra/dotfiles/blob/src/bin/randomVideo) is implemented using the fish shell. It optionally takes two arguments.
+[`randomVideo`](https://github.com/avindra/dotfiles/blob/src/bin/randomVideo) is implemented using the fish shell. It takes up to two parameters.
 
 Usage: `randomVideo $width [$height]`
 
