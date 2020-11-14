@@ -19,9 +19,9 @@ shared memory (/dev/shm)|/dev/shm
 
 ## Implementation
 
-`bin/lib/dir` (implemented currently with `Bash` and `cut`) is referenced by a shell function named `dir` in the Fish and Bash profiles. The core `bin/lib/dir` generates a directory picker, powered by [fzf](https://github.com/junegunn/fzf). Changing the current directory is generally a concern of the shell, and thus `dir` **MUST** be implemented as a shell function.
+`bin/lib/dir` is referenced by a shell function named `dir` in the Fish and Bash profiles. The core `bin/lib/dir` generates a directory picker, powered by [fzf](https://github.com/junegunn/fzf). Changing the current directory is generally a concern of the shell, and thus `dir` **MUST** be implemented as a shell function.
 
-Note about future work: the `bin/lib/dir` innards are shell agnostic and should be ported from Bash to Fish or another language more well suited to handling the job (shouldn't have to use `cut`, `awk`, etc).
+Previously, the core code was implemented in `Bash`, later Bash with `cut` with the new config format requirement, and finally now it is using 100% Fish shell code. The design remains intact, as the Bash script is able to leverage the innards of `bin/lib/dir` all the same. 
 
 ## :warning: Legacy Configuration
 
