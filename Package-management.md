@@ -3,7 +3,11 @@
 As an openSUSE user, I use `zypper` to install packages.
 
 ```bash
-$ zypper --no-refresh install --no-recommends feh fzf \
+$ zypper --no-refresh install --no-recommends \
+  fish \
+# Note: more compl pkgs may be available via fisher
+  ripgrep-fish-completion alacritty-fish-completion \
+  feh fzf \
   rofi scrot dunst \
   lightdm picom i3-gaps i3status rxvt-unicode \
   xlockmore \
