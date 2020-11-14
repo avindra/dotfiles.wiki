@@ -3,8 +3,26 @@
 Some systems choose to map `dir` to `ls` as a convenience for DOS users; in these cases, the DOS alias is removed for the sake of the new function.
 
 ## Configuration
+The config is at `~/.config/dir/list`.
 
-The data structure is an associative array (i.e., hash/map) [requires Bash 4](https://stackoverflow.com/a/3467959/270302), and therefore MacOS users are advised to install the latest Bash from homebrew.
+A sample with the intended usage/spec is available below:
+
+```sh
+#Downloads|/mnt/tr200/Downloads  <-- note commented folders are still supported (SHOULD be 1st char in line)
+PXE Server|mnt/tr200/ISOS
+Videos|/mnt/space/Videos
+
+Games|/mnt/space/Games
+shared memory (/dev/shm)|/dev/shm
+```
+
+
+
+## :warning: Legacy Configuration
+
+:skull: Note this is not supported anymore. Use the new format, which will work with both Fish and Bash.
+
+The data structure was an associative array (i.e., hash/map) [requires Bash 4](https://stackoverflow.com/a/3467959/270302), and therefore MacOS users are advised to install the latest Bash from homebrew.
 
 The config is at `~/.config/dir/list`.
 
