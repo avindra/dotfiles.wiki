@@ -25,27 +25,30 @@ $ dir
 
 Just run `dir`. You will be asked to select one of the bookmarked directories. 
 
-After picking a directory, you get to `cd` to it immediately thereafter.
+After picking a directory, your shell is `cd` to it thereafter.
+
+It's a fast way one might change their working directory to another of the common directories they might use.
 
 Internally, `dir` uses [pushd](https://en.wikipedia.org/wiki/Pushd_and_popd), which means you can use `cd -` or `popd` to get back to the folder you were in before.
 
 Hooks are implemented for both **Bash** and **Fish**.
 
-On development: the coding interface is designed to support transitioning to other shells sharing common semantics, as well as a dead simple integration with some core code that handles most of the functionality.
+On development: the code was designed to enable transitioning to other shells, as the core code (`bin/lib/dir`) handles the bulk of the functionality.
 
 ## Implementation
 
 `bin/lib/dir` is referenced by a shell function named `dir` in the Fish and Bash profiles. The core `bin/lib/dir` generates a directory picker, powered by [fzf](https://github.com/junegunn/fzf). Changing the current directory is generally a concern of the shell, and thus `dir` **MUST** be implemented as a shell function.
 
-Previously, the core code was implemented in `Bash`, later Bash with `cut` with the new config format requirement, and finally now it is using 100% Fish shell code. The design remains intact, as the Bash script is able to leverage the innards of `bin/lib/dir` all the same. 
+Previously, the core code was implemented in `Bash`. Soon, it became apparent that a new data format would be of great convenience for porting to a new shell. Bash ended up having two `cut`s after this change, so it has since been transitioned 100% to the Fish shell language. Also, the design remains intact, so: 
+
+ * Porting to new shells should be easy
+ * The majority of the code is defined in one coherent middleware
 
 ## :warning: Legacy Configuration
 
 :skull: Note this is not supported anymore after [moving to the new config file format](https://github.com/avindra/dotfiles/commit/6725fdd8612b077479608ad43db0cf664b2accf1). Use the new format, which enables usage of `dir` in Fish and Bash.
 
-The data structure was an associative array (i.e., hash/map) [requires Bash 4](https://stackoverflow.com/a/3467959/270302), and therefore MacOS users were advised to install the latest Bash from homebrew. This is a convenient way to get a HashMap/Dictionary DS in the shell as the array was lazily `source`ed in.
-
-The config is at `~/.config/dir/list`.
+The global data structure called `folders` in (`~/.config/dir/list`) was an associative array (i.e., hash/map) [requires Bash 4](https://stackoverflow.com/a/3467959/270302), and therefore MacOS users were advised to install the latest Bash from homebrew. This is a convenient way to get a HashMap/Dictionary entity inside of a shell script, as the array was simply defined as-is via the `source` command.
 
 A sample with intended usage can be found below:
 
