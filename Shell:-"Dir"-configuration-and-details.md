@@ -17,6 +17,22 @@ Games|/mnt/space/Games
 shared memory (/dev/shm)|/dev/shm
 ```
 
+## Usage
+
+```
+$ dir
+```
+
+Just run `dir`. You will be asked to select one of the bookmarked directories. 
+
+After picking a directory, you get to `cd` to it immediately thereafter.
+
+Internally, `dir` uses [pushd](https://en.wikipedia.org/wiki/Pushd_and_popd), which means you can use `cd -` or `popd` to get back to the folder you were in before.
+
+Hooks are implemented for both **Bash** and **Fish**.
+
+On development: the coding interface is designed to support transitioning to other shells sharing common semantics, as well as a dead simple integration with some core code that handles most of the functionality.
+
 ## Implementation
 
 `bin/lib/dir` is referenced by a shell function named `dir` in the Fish and Bash profiles. The core `bin/lib/dir` generates a directory picker, powered by [fzf](https://github.com/junegunn/fzf). Changing the current directory is generally a concern of the shell, and thus `dir` **MUST** be implemented as a shell function.
