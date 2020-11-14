@@ -16,17 +16,21 @@ Games|/mnt/space/Games
 shared memory (/dev/shm)|/dev/shm
 ```
 
+## Implementation
 
+`bin/lib/dir` (implemented currently with `Bash` and `cut`) is referenced by a shell function named `dir` in the Fish and Bash profiles. The core `bin/lib/dir` generates a directory picker, powered by [fzf](https://github.com/junegunn/fzf). Changing the current directory is generally a concern of the shell, and thus `dir` **MUST** be implemented as a shell function.
+
+Note about future work: the `bin/lib/dir` innards are shell agnostic and should be ported from Bash to Fish or another language more well suited to handling the job (shouldn't have to use `cut`, `awk`, etc).
 
 ## :warning: Legacy Configuration
 
-:skull: Note this is not supported anymore. Use the new format, which will work with both Fish and Bash.
+:skull: Note this is not supported anymore after [moving to the new config file format](https://github.com/avindra/dotfiles/commit/6725fdd8612b077479608ad43db0cf664b2accf1). Use the new format, which enables usage of `dir` in Fish and Bash.
 
-The data structure was an associative array (i.e., hash/map) [requires Bash 4](https://stackoverflow.com/a/3467959/270302), and therefore MacOS users are advised to install the latest Bash from homebrew.
+The data structure was an associative array (i.e., hash/map) [requires Bash 4](https://stackoverflow.com/a/3467959/270302), and therefore MacOS users were advised to install the latest Bash from homebrew. This is a convenient way to get a HashMap/Dictionary DS in the shell as the array was lazily `source`ed in.
 
 The config is at `~/.config/dir/list`.
 
-A sample with intended usage is available below:
+A sample with intended usage can be found below:
 
 ```sh
 #!/bin/bash
@@ -41,7 +45,3 @@ folders=( \
 )
 
 ```
-
-## Implementation
-
-`folders` is sourced in, and is referenced by the shell function `dir` in order to generate a directory picker, powered by [fzf](https://github.com/junegunn/fzf), which has good pipelining support. Changing the current directory is generally a concern of the shell, and thus `dir` is implemented as a shell function.
