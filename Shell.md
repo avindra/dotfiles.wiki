@@ -17,9 +17,7 @@ The idea is to take bits from `/dev/urandom` (`/dev/random` should be an option)
 
 An essential for a given shell is to have a pick-list to easily hop between a particular set of directories.
 
-The `dir` command has not yet been ported to Fish, but this will be done soon.
-
-I am only implementing it if the configuration can be shared, which means the format of configured directories is changing (Probably to `Label|dir` split across new lines).
+The `dir` command has now been ported to Fish. See [`dir`](https://github.com/avindra/dotfiles/wiki/Shell:-%22Dir%22-configuration-and-details) page for more info.
 
 ## Bash
 
