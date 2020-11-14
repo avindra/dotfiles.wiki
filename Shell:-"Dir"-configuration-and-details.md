@@ -1,8 +1,9 @@
-`dir` is a custom shell command for Bash that changes to a target directory.
+`dir` is a custom shell command for the Fish shell that changes to a target directory from a configured pick list.
 
-Some systems choose to map `dir` to `ls` as a convenience for DOS users; in these cases, the DOS alias is removed for the sake of the new function.
+It was originally written for, and still has interfaces for Bash. In Bash, some systems choose to map `dir` to `ls` as a convenience for DOS users; in these cases, the DOS alias is removed for the sake of our `dir` function.
 
 ## Configuration
+
 The config is at `~/.config/dir/list`.
 
 A sample with the intended usage/spec is available below:
