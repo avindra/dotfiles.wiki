@@ -13,12 +13,12 @@ You may want to `chsh -s` to the later bash from Homebrew for newer Bash feature
 
 (optional) Apps:
 
-4. `brew install firefox`
+4. `brew install firefox google-chrome visual-studio-code`
 
 †  MacOS has some of these preinstalled, but often on outdated patchsets (for example, Big Sur still ships with Bash 3 due to a license related legal concern. Bash 5 has been released).
 
-## ChunkWM frozen
+## :coffin: ChunkWM is dead
 
-MacOS support was impl around 2017. At the time, **ChunkWM** was the latest supported koekishiya effort. Nowadays, you would want [Yabai](https://github.com/koekeishiya/yabai), which I imagine is as good or even better than ChunkWM.
+MacOS support was impl around 2017 (probably for El Capitan due to corporate lag). At the time, **ChunkWM** was the de facto WM experience for MacOS. Nowadays, you would want [Yabai](https://github.com/koekeishiya/yabai), which I imagine is as good or even better than ChunkWM since it is also from koekishiya.
 
-On Big Sur (OS 11+), you want Yabai, which [requires removing Apple security gates](https://github.com/koekeishiya/yabai/wiki/Disabling-System-Integrity-Protection), and [a complicated setup](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)). That is, it's very similar to the ChunkWM setup.
+Yabai [requires removing Apple security gates](https://github.com/koekeishiya/yabai/wiki/Disabling-System-Integrity-Protection), and [a complicated setup](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)). That is, it's very similar to the ChunkWM setup.
