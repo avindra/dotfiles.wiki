@@ -3,17 +3,17 @@
 MacOS still lacks a native package manager. It has a number of inconsistencies from a typical free software distribution. Therefore:
 
 1. [Install Homebrew](https://brew.sh/#install)
-2. `brew install git bash bash-completion fzf coreutils`†
+2. `brew install iterm2 fish git bash bash-completion fzf coreutils`†
 
-Remember to `chsh -s` to the later bash from Homebrew to avoid defaulting to ZSH.
+You may want to `chsh -s` to the later bash from Homebrew for newer Bash features and avoiding the ZSH default.
 
 (optional) Coding tools:
 
-3. `brew install planck neovim node`
+3. `brew install planck neovim deno ripgrep`
 
 (optional) Apps:
 
-4. `brew install firefox iterm2`
+4. `brew install firefox`
 
 †  MacOS has some of these preinstalled, but often on outdated patchsets (for example, Big Sur still ships with Bash 3 due to a license related legal concern. Bash 5 has been released).
 
@@ -21,7 +21,4 @@ Remember to `chsh -s` to the later bash from Homebrew to avoid defaulting to ZSH
 
 MacOS support was impl around 2017. At the time, **ChunkWM** was the latest supported koekishiya effort. Nowadays, you would want [Yabai](https://github.com/koekeishiya/yabai), which I imagine is as good or even better than ChunkWM.
 
-On Big Sur (OS 11+), you want Yabai, and there are active development quirks (replacing Dock for example):
-
- https://github.com/koekeishiya/yabai/issues/589
-
+On Big Sur (OS 11+), you want Yabai, which [requires removing Apple security gates](https://github.com/koekeishiya/yabai/wiki/Disabling-System-Integrity-Protection), and [a complicated setup](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)). That is, it's very similar to the ChunkWM setup.
