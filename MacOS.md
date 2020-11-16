@@ -17,8 +17,14 @@ You may want to `chsh -s` to the later bash from Homebrew for newer Bash feature
 
 †  MacOS has some of these preinstalled, but often on outdated patchsets (for example, Big Sur still ships with Bash 3 due to a license related legal concern. Bash 5 has been released).
 
-## :coffin: ChunkWM is dead
+## Install window manager (Yabai)
 
-MacOS support was impl around 2017 (probably for El Capitan due to corporate lag). At the time, **ChunkWM** was the de facto WM experience for MacOS. Nowadays, you would want [Yabai](https://github.com/koekeishiya/yabai), which I imagine is as good or even better than ChunkWM since it is also from koekishiya.
+[Yabai](https://github.com/koekeishiya/yabai) is the best (and one of the only) tiling WM for MacOS.
 
-Yabai [requires removing Apple security gates](https://github.com/koekeishiya/yabai/wiki/Disabling-System-Integrity-Protection), and [a complicated setup](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)). That is, it's very similar to the ChunkWM setup.
+Yabai [requires removing Apple security gates](https://github.com/koekeishiya/yabai/wiki/Disabling-System-Integrity-Protection) in order for all features to work properly, and [a complicated setup](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)). That is, it's very similar to the ChunkWM setup (see notes below).
+
+Once the painful setup is done, it's well worth it. You end up with a Tiling window management experience, but without greatly disturbing the native MacOS user interface.
+
+## :coffin: ChunkWM is dead, long live Yabai
+
+MacOS support was first implemented around 2017 (probably for El Capitan due to corporate lag). At the time, **ChunkWM** was the de facto WM experience for MacOS. koekishiya is the author of chunkwm, and he has a habit (so far) of renaming the WM every few major MacOS releases.
