@@ -27,4 +27,4 @@ Once the painful setup is done, it's well worth it. You end up with a Tiling win
 
 ## :coffin: ChunkWM is dead, long live Yabai
 
-MacOS support was first implemented around 2017 (probably for El Capitan due to corporate lag). At the time, **ChunkWM** was the de facto WM experience for MacOS. koekishiya is the author of chunkwm, and he has a habit (so far) of renaming the WM every few major MacOS releases.
+MacOS support was first implemented around 2017 (probably for El Capitan due to corporate lag). At the time, **ChunkWM** was the de facto WM experience for MacOS. koekishiya is the author of chunkwm, and he has a habit (so far) of renaming the WM every few major MacOS releases. Migrating from [ChunkWM to Yabai](https://github.com/avindra/dotfiles/commit/3fcd54134ba3fde034c635802e173abe006e0a9d) for example, is not too bad because many configuration strings are invariant between the two.
