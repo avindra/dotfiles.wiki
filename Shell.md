@@ -1,7 +1,8 @@
-## Future of shell interfaces
+## :fish: sh
 
-I am keen on trying new shells as they are being developed, such as the [Fish shell](https://en.wikipedia.org/wiki/Fish_(Unix_shell)), which is a ground-up implementation that takes a hard left turn away from a stringent POSIX shell definition. It is the default shell I use [since about Nov 2020](https://github.com/avindra/dotfiles/commit/bcba0d0c6ba979f4424ec395fad4346407e41e66).
+I use the [Fish shell](https://en.wikipedia.org/wiki/Fish_(Unix_shell)), which is a ground-up implementation that smooths out the rough edges of the ancient POSIX shell. It is the default shell I use [since about Nov 2020](https://github.com/avindra/dotfiles/commit/bcba0d0c6ba979f4424ec395fad4346407e41e66).
 
+Fish is required to use this repo, but you are welcome to stick with Bash because the Bash code is still around.
 
 ### randomVideo
 
