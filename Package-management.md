@@ -1,6 +1,6 @@
 ## Zypper
 
-As an openSUSE user, I use `zypper` to install packages.
+As an openSUSE user, I use [`zypper`](https://en.opensuse.org/SDB:Zypper_manual#COMMANDS) to install packages.
 
 ```bash
 $ zypper --no-refresh install --no-recommends \
