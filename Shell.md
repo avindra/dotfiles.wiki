@@ -19,9 +19,9 @@ An essential for a given shell is to have a pick-list to easily hop between a pa
 
 The `dir` command has now been ported to Fish. See [`dir`](https://github.com/avindra/dotfiles/wiki/Shell:-%22Dir%22-configuration-and-details) page for more info.
 
-## Bash
+## :warning:  Bash
 
-I am a Bash user by experience. Bash is robust and mature, but it isn't without its quirks. Generally, if one runs into the edge cases where Bash fails, failing StackOverflow research and a bit of effort, you might ultimately move your logic into the codebase of a formal programming language.
+I know how to use Bash and some facts about making shell scripts POSIX compliant and portable. Bash is robust and mature shell, but it certainly has quirks. Generally, if one runs into the edge cases where Bash fails, failing StackOverflow research and a bit of effort, you might ultimately move your logic into the codebase of a formal programming language.
 
  * [KSH](https://en.wikipedia.org/wiki/KornShell) is older than Bash, and has subtle differences in its implementation of a Bourne shell
  * [C shell](https://en.wikipedia.org/wiki/C_shell) is similar to these both, but with notable differences in the syntax of its control structures
@@ -29,3 +29,6 @@ I am a Bash user by experience. Bash is robust and mature, but it isn't without 
 
 As an interface for the shell, Bash is a good practical choice as it is covers access to a wide variety of systems an individual might care about.
 
+Formally, I stop using Bash after 2020 because software easy to port and containerize and thus knowing specific legacy shells bears less relevance than it did before Docker and virtualization came along.
+
+The Fish shell is a robust and friendly shell, and shares the good parts. And it's error reporter tells you how to convert your legacy shell semantics to the "fish"-native approach, which does end up looking cleaner when all is said and done.
