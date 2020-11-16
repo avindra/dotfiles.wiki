@@ -2,7 +2,7 @@
 
 I use the [Fish shell](https://en.wikipedia.org/wiki/Fish_(Unix_shell)), which is a ground-up implementation that smooths out the rough edges of the ancient POSIX shell. It is the default shell I use [since about Nov 2020](https://github.com/avindra/dotfiles/commit/bcba0d0c6ba979f4424ec395fad4346407e41e66).
 
-Fish is required to use this repo, but you are welcome to stick with Bash because the Bash code is still around.
+Fish is required to use this repo, but you are welcome to use Bash as the profile is still around. 
 
 ### randomVideo
 
