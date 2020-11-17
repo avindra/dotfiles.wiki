@@ -1,6 +1,6 @@
 ## Installation
 
-Make `~` a git repo. That's it! [Stolen from a great StackOverflow post](http://stackoverflow.com/a/18999726/270302):
+Make `~` a git repo. [Stolen from a great StackOverflow post](http://stackoverflow.com/a/18999726/270302):
 
 Note: `cd` without any arguments automatically changes to your home folder.
 
@@ -16,6 +16,7 @@ git fetch
 git checkout -f -t origin/src
 ```
 
+:warning:  Note: Beyond this, there are some `_setup*` functions that need to be called at least one time manually (i.e., during the setup).
 
 ## Upgrades
 
@@ -47,3 +48,14 @@ Deleting the `.git` folder
 cd
 rm -fr .git
 ```
+
+
+## Design
+
+> Put it in SCM.
+
+The ~ folder is a git repository that you can push and pull directly from.
+
+What's the limitation? That I cannot go beyond ~ (i.e., no mucking around in /etc). However, one typically doesn't want to muck about much in the /etc folder, as the defaults for a given operating system tend to be secure and well defined.
+
+One advantage to storing your work in SCM is that setting up your environment or keeping it in sync is that this is a matter of managing the source repository.
