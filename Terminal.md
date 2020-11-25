@@ -8,7 +8,7 @@ It's [not as nimble as urxvt](https://github.com/alacritty/alacritty/issues/241#
 
 ## :wave:  rxvt-unicode (urxvt): a robust, lightweight terminal
 
-The terminal I used for a few years is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html). It has a daemon mode which is included in `.xinitrc`. Client windows attach to the daemon, which results in much less memory usage overall. One of key weaknesses of urxvt is around fonts:
+The terminal I used for a few years was [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html). It has a daemon mode which is included in `.xinitrc`. Client windows attach to the daemon, which results in much less memory usage overall. One of key weaknesses of urxvt is around fonts:
 
  * emojis do not render in their usual artistic flavorings, but there is some basic support for rendering the shapes.
  * a number of fonts are not usable, but you can eventually find one that works
