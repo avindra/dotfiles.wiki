@@ -4,6 +4,8 @@ I use alacritty. The color theme is integrated [via a pywal template](https://gi
 
 If you have the [Rust toolchain](https://rustup.rs/) installed, run `cargo install alacritty` to get the terminal.
 
+It's [not as nimble as urxvt](https://github.com/alacritty/alacritty/issues/241#issuecomment-720331714), but the features are probably worth it.
+
 ## :wave:  rxvt-unicode (urxvt): a robust, lightweight terminal
 
 The terminal I used for a few years is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html). It has a daemon mode which is included in `.xinitrc`. Client windows attach to the daemon, which results in much less memory usage overall. One of key weaknesses of urxvt is around fonts:
