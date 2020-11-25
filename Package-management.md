@@ -9,7 +9,7 @@ $ zypper --no-refresh install --no-recommends \
   ripgrep-fish-completion alacritty-fish-completion \
   feh fzf \
   rofi scrot dunst \
-  lightdm picom i3-gaps i3status rxvt-unicode \
+  lightdm picom i3-gaps i3status \
   xlockmore \
   playerctl \
 # Got vim fingers?
