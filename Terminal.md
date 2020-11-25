@@ -10,6 +10,7 @@ The terminal I used for a few years is [rxvt-unicode](http://software.schmorp.de
 
  * emojis do not render in their usual artistic flavorings, but there is some basic support for rendering the shapes.
  * a number of fonts are not usable, but you can eventually find one that works
+ * getting 24-bit color requires a patch which is not generally applied in released builds
 
 ## Other terminal emulators I like
 
