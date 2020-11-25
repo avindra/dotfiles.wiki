@@ -1,4 +1,12 @@
-The terminal I use is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html). It has a daemon mode which is included in `.xinitrc`. Client windows attach to the daemon, which results in much less memory usage overall. One of key weaknesses of urxvt is around fonts:
+## alacritty
+
+I use alacritty. The color theme is integrated [via a pywal template](https://github.com/avindra/dotfiles/blob/7882a317043f8d7635b6244e1e92b2c6f89d5be4/.config/wal/templates/alacritty.yml#L228-L252).
+
+If you have the [Rust toolchain](https://rustup.rs/) installed, run `cargo install alacritty` to get the terminal.
+
+## :wave:  rxvt-unicode (urxvt): a robust, lightweight terminal
+
+The terminal I used for a few years is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html). It has a daemon mode which is included in `.xinitrc`. Client windows attach to the daemon, which results in much less memory usage overall. One of key weaknesses of urxvt is around fonts:
 
  * emojis do not render in their usual artistic flavorings, but there is some basic support for rendering the shapes.
  * a number of fonts are not usable, but you can eventually find one that works
@@ -10,7 +18,7 @@ The terminal I use is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode
  * [hyper](https://github.com/vercel/hyper): JavaScript terminals. Disclosure: I last used version 2 or 1
  * [xterm](https://en.wikipedia.org/wiki/Xterm): been around forever, works great
  * [xfce4-terminal](https://wiki.archlinux.org/index.php/Xfce#Terminal_color_themes_or_palettes): Graphical driven config with good support for theming
- * [iTerm2](https://www.iterm2.com/) (_for MacOS_): essential replacement for vanilla MacOS Terminal
+ * [iTerm2](https://www.iterm2.com/) (_for MacOS_): still a good replacement for vanilla MacOS Terminal
  * [xiate](https://www.uninformativ.de/git/xiate/file/README.html): minimal term with good feature set (uses gtk3, vte)
 
 Additionally, there are some exciting new terminal emulators under development that run on GPU:
