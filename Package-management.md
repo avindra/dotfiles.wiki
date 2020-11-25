@@ -4,7 +4,7 @@ As an openSUSE user, I use [`zypper`](https://en.opensuse.org/SDB:Zypper_manual#
 
 ```bash
 $ zypper --no-refresh install --no-recommends \
-  fish \
+  fish alacritty \
 # Note: more compl pkgs may be available via fisher
   ripgrep-fish-completion alacritty-fish-completion \
   feh fzf \
