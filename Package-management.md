@@ -1,9 +1,11 @@
 ## On operating systems or linux distributions
 
-openSUSE Tumbleweed is a well rounded distribution but there are a few issues.
+openSUSE Tumbleweed is a well rounded distribution, and arguably the best rolling-release Linux distribution. But there are a few issues.
 
  * NVIDIA users beware, for the [Nvidia driver goes through cycles of requiring manual install](https://en.opensuse.org/SDB:NVIDIA_the_hard_way#Install_the_driver). If you need to switch to a short-lived driver for new kernel support, you are SOL if you want standard, regular updates as you are now required to recompile the NVIDIA modules if updates contain a new kernel snapshot.
-   * Another option is to lock the kernel updates temporarily with `zypper al kernel-default`, so that you can update the rest of your programs normally while the driver makes its way over to the stable release channel.
+   * An alternative: prevent kernel updates temporarily by locking the kernel with `zypper al kernel-default`.
+      * You can update the rest of your programs normally while the driver makes its way over to the stable release channel.
+      * Remember to remove the lock if you use this approach.
 
 ## Zypper
 
