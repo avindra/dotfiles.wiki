@@ -1,10 +1,15 @@
 ## alacritty
 
-I use alacritty. The color theme is integrated [via a pywal template](https://github.com/avindra/dotfiles/blob/7882a317043f8d7635b6244e1e92b2c6f89d5be4/.config/wal/templates/alacritty.yml#L228-L252).
+I use [alacritty](https://github.com/alacritty/alacritty), a new (2016) emulator written in Rust that targets the GPU for rendering. The color theme is integrated [via a pywal template](https://github.com/avindra/dotfiles/blob/7882a317043f8d7635b6244e1e92b2c6f89d5be4/.config/wal/templates/alacritty.yml#L228-L252). A workaround is applied so that `CTRL+K` resets the scrollback and data buffer correctly.
 
 If you have the [Rust toolchain](https://rustup.rs/) installed, run `cargo install alacritty` to get the terminal.
 
-It's [not as nimble as urxvt](https://github.com/alacritty/alacritty/issues/241#issuecomment-720331714), but the features are probably worth it.
+:warning: Current problems with alacritty (as of `0.6.0`):
+
+ * It's [not as nimble as other emulators](https://github.com/alacritty/alacritty/issues/241#issuecomment-720331714)
+ * [High memory demands](https://github.com/alacritty/alacritty/issues/2528)
+ * [No support for pooling resources](https://github.com/alacritty/alacritty/issues/607) across [multiple instances](https://github.com/alacritty/alacritty/issues/241) of the terminal.
+ * [Requires a workaround](https://gist.github.com/avindra/dd2c6f14ec6e03b05261d370ef60c9d8) for reset escape sequence to work correctly.
 
 ## :wave:  rxvt-unicode (urxvt): a robust, lightweight terminal
 
@@ -16,6 +21,7 @@ The terminal I used for a few years was [rxvt-unicode](http://software.schmorp.d
 
 ## Other terminal emulators I like
 
+ * [kitty](https://github.com/kovidgoyal/kitty): GPU terminal written in Python+C. About as heavy as Alacritty.
  * [LXterminal](https://wiki.lxde.org/en/LXTerminal): good feature set, very configurable (with graphical menus).
  * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term): cool effects for archival purposes. is not the practical choice
  * [hyper](https://github.com/vercel/hyper): JavaScript terminals. Disclosure: I last used version 2 or 1
@@ -24,21 +30,24 @@ The terminal I used for a few years was [rxvt-unicode](http://software.schmorp.d
  * [iTerm2](https://www.iterm2.com/) (_for MacOS_): still a good replacement for vanilla MacOS Terminal
  * [xiate](https://www.uninformativ.de/git/xiate/file/README.html): minimal term with good feature set (uses gtk3, vte)
 
-Additionally, there are some exciting new terminal emulators under development that run on GPU:
-
- * [kitty](https://github.com/kovidgoyal/kitty): GPU terminal written in Python+C 
- * [alacritty](https://github.com/alacritty/alacritty): GPU based term written in Rust
-
-I have tried both and are too RAM heavy for my liking (close to 100MB for each instance), but maybe users who only have a single Terminal available at a time would benefit from using it.
-
 ## Windows
 
-If you must use Windows, there are a few programs that you should add:
+If you must use Windows, there are a few programs that you should add (in this order):
 
  * [git for windows](https://github.com/git-for-windows/git/releases/latest) source of coreutils and the core POSIX environment
- * [SuperPutty](https://github.com/jimradford/superputty) with a little bit of puTTy setting tweaking, it is the ultimate for the `ssh` connected terminal users. 
- * [cmder](https://cmder.net/) (and its base [ConEmu](https://github.com/Maximus5/ConEmu)) are essential for a good console experience on Windows
+ * [cmder](https://cmder.net/) (and its base [ConEmu](https://github.com/Maximus5/ConEmu)) are essential for a good console experience on Windows.
+   * :information_source: If you installed Git already, then get the `mini` version of cmder to avoid having a  :warning:  duplicate shell toolchain.
 
-Alternatively, you can live inside of a WSL environment if your CPU supports virtualization (i.e., use the normal environment with WSL as an intermediate in the substrate, and project it onto [VcXsrv](https://sourceforge.net/projects/vcxsrv/) or comparable).
+
+### WSL managed environment
+
+Alternatively, you can live inside of a WSL 2.0 environment if your CPU supports virtualization (i.e., use the normal environment with WSL as an intermediate in the substrate, and project it onto [VcXsrv](https://sourceforge.net/projects/vcxsrv/) or comparable).
+
+### WSL 1.0 (syscall hooking) 
 
 Finally, one may opt for the final release of WSL 1.0 (and perhaps an outdated patchset of Windows 10). The first WSL implementation operated entirely on the level of syscalls. This which was a much more subtle approach that Microsoft has now abandoned, as WSL 2 now simply [requires enabling Hyper-V](https://docs.microsoft.com/en-us/windows/wsl/compare-versions) and running a managed vm. It is unclear what the status on integration between the operating systems looks like and I haven't tried WSL 2.0 yet.
+
+### Other interesting programs for Windows
+
+ * [winget](https://github.com/microsoft/winget-cli), which should be built in to Windows 10 by default, is Microsoft's answer to [chocolatey](https://chocolatey.org/).
+ * [SuperPutty](https://github.com/jimradford/superputty) with a little bit of [puTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/) setting tweaking, it is the ultimate for the `ssh` connected terminal users. Users who only connect to linux machines remotely may prefer using SuperPutty exclusively instead of using WSL or Cygwin.
