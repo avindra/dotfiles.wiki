@@ -39,13 +39,15 @@ If you must use Windows, there are a few programs that you should add (in this o
    * :information_source: If you installed Git already, then get the `mini` version of cmder to avoid having a  :warning:  duplicate shell toolchain.
 
 
-### WSL managed environment
+### WSL 2.0: accepting a managed environment
 
-Alternatively, you can live inside of a WSL 2.0 environment if your CPU supports virtualization (i.e., use the normal environment with WSL as an intermediate in the substrate, and project it onto [VcXsrv](https://sourceforge.net/projects/vcxsrv/) or comparable).
+Alternatively, you can live inside of a WSL 2.0 environment if your CPU supports virtualization (i.e., use the normal environment with WSL as an intermediate in the substrate, and project it onto [VcXsrv](https://sourceforge.net/projects/vcxsrv/) or comparable). I haven't tried WSL 2.0 yet.
 
-### WSL 1.0 (syscall hooking) 
+### WSL 1.0: a landmark achievement
 
-Finally, one may opt for the final release of WSL 1.0 (and perhaps an outdated patchset of Windows 10). The first WSL implementation operated entirely on the level of syscalls. This which was a much more subtle approach that Microsoft has now abandoned, as WSL 2 now simply [requires enabling Hyper-V](https://docs.microsoft.com/en-us/windows/wsl/compare-versions) and running a managed vm. It is unclear what the status on integration between the operating systems looks like and I haven't tried WSL 2.0 yet.
+Finally, one may opt for the final release of WSL 1.0 (and perhaps an outdated patchset of Windows 10). The first WSL implementation operated entirely on the level of syscalls. This was a much more subtle approach that Microsoft has now abandoned, as WSL 2 now simply [requires enabling Hyper-V](https://docs.microsoft.com/en-us/windows/wsl/compare-versions) and running a managed vm.
+
+This has one upside that you can use docker through the managed WSL vm, but an obvious downside of abandoning an effort to truly merge the interfaces. At one point, there was a plan for example, for `ps` to be able to see Windows processes, and conversely, for Windows processes to be able to see the linux ones. I assume it all fell apart when some  person(s) started screaming about potential misuses of the subsystems. The problem is compounded if the Windows engineers are not supported or motivated to work such projects.
 
 ### Other interesting programs for Windows
 
