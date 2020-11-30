@@ -28,7 +28,6 @@ The terminal I used for a few years was [rxvt-unicode](http://software.schmorp.d
  * [xterm](https://en.wikipedia.org/wiki/Xterm): been around forever, works great
  * [xfce4-terminal](https://wiki.archlinux.org/index.php/Xfce#Terminal_color_themes_or_palettes): Graphical driven config with good support for theming
  * [iTerm2](https://www.iterm2.com/) (_for MacOS_): still a good replacement for vanilla MacOS Terminal
- * [xiate](https://www.uninformativ.de/git/xiate/file/README.html): minimal term with good feature set (uses gtk3, vte)
 
 ## Windows
 
