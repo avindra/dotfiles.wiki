@@ -19,7 +19,7 @@ You may want to `chsh -s` to the later bash from Homebrew for newer Bash feature
 
 ## Install window manager (Yabai)
 
-[Yabai](https://github.com/koekeishiya/yabai) is the best (and one of the only) tiling WM for MacOS.
+[Yabai](https://github.com/koekeishiya/yabai) is the best (and one of the only) tiling WM for MacOS. The config and layout behavior is closely designed after [bspwm](https://github.com/baskerville/bspwm) and [sxhkd](https://github.com/baskerville/sxhkd). Note that Yabai pairs with [skhd](https://github.com/koekeishiya/skhd). The separate hotkey daemon has a design where keybindings are not [strictly bound to one](https://en.wikipedia.org/wiki/Vendor_lock-in) particular window manager.
 
 Yabai [requires removing Apple security gates](https://github.com/koekeishiya/yabai/wiki/Disabling-System-Integrity-Protection) in order for all features to work properly, and [a complicated setup](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)). That is, it's very similar to the ChunkWM setup (see notes below).
 
