@@ -22,7 +22,7 @@ $ zypper --no-refresh install --no-recommends \
   xlockmore \
   playerctl \
 # Got vim fingers?
-  ranger neovim
+  ranger vim
 ```
 
 I assume Python is on the system, and so you run:
