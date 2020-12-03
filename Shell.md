@@ -4,9 +4,26 @@ I use the [Fish shell](https://en.wikipedia.org/wiki/Fish_(Unix_shell)), which i
 
 On MacOS, changing your shell is not permitted by the Apple system. Therefore, hacks are used (a `[ -t 1 ]` gate), to ensure the Fish shell starts up whenever the user wants to allocate a new TTY. This ensures compatibility with existing shell scripts in the Apple system, while allowing the user to use a better shell. ZSH might be an ok shell, but it's semantics hardly depart from Bash. Thus I did not use the ZSH interface.
 
-The Fish shell respects the tradition of the POSIX shell and implements the vast surface of the familiar APIs. In fact, it's parser will throw specific errors at you when it detects legacy shell syntax. From this, we are shown how all of the legacy semantics are encoded into the fish shell. This is a great comfort for any users who are familiar with traditional shells, and contributes greatly to the design of shell interfaces in general.
+:information_source: Why Fish? This shell respects the tradition of the POSIX shell and implements the vast surface of the familiar APIs. In fact, it's parser will throw specific errors at you when it detects legacy shell syntax. From this, we are shown how all of the legacy semantics are encoded into the fish shell. This is a great comfort for any users who are familiar with traditional shells, and contributes greatly to the design of shell interfaces in general.
 
-Fish is required to use this repo, but you are welcome to use Bash as the profile is still around. 
+> :information_source:  Fish is required to use this repo, but you are welcome to use Bash as the profile is still around. 
+
+### Rooted fish  :fishing_pole_and_fish: 
+
+One time setup: link your root profile to the user account fish:
+
+```bash
+$ sudo su -
+$ whoami
+# ensure you see root here
+$ ln -s   /home/yourUserAccount/.config/fish/config.fish ~/.config/fish/config.fish
+```
+
+Now the configured fish environment is available as root!†
+
+> :information_source:  There is an abbreviation for `su` that will sudo to root using the fish shell. This is used to circumvent cases where Bash is still the `chsh` shell.
+
+> † Excepting plugins, which are better left in the scope of a user account.
 
 ### randomVideo
 
