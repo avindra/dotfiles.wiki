@@ -2,7 +2,7 @@
 
 I use the [Fish shell](https://en.wikipedia.org/wiki/Fish_(Unix_shell)), which is a ground-up implementation that smooths out the rough edges of the ancient POSIX shell. It is the default shell I use [since about Nov 2020](https://github.com/avindra/dotfiles/commit/bcba0d0c6ba979f4424ec395fad4346407e41e66).
 
-On MacOS, changing your shell is not permitted by the Apple system. Therefore, hacks are used (a `[ -t 1 ]` gate), to ensure the Fish shell starts up whenever the user wants to allocate a new TTY. This ensures compatibility with existing shell scripts in the Apple system, while allowing the user to use a better shell. ZSH might be an ok shell, but it's semantics hardly depart from Bash. Thus I did not use the ZSH interface.
+On MacOS, [changing to certain shells is not permitted](https://github.com/avindra/dotfiles/wiki/MacOS:-Changing-to-%22non-standard%22-shells) by the Apple system.
 
 :information_source: Why Fish? This shell respects the tradition of the POSIX shell and implements the vast surface of the familiar APIs. In fact, it's parser will throw specific errors at you when it detects legacy shell syntax. From this, we are shown how all of the legacy semantics are encoded into the fish shell. This is a great comfort for any users who are familiar with traditional shells, and contributes greatly to the design of shell interfaces in general.
 
