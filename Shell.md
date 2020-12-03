@@ -1,6 +1,6 @@
 ## :fish: sh
 
-I use the [Fish shell](https://en.wikipedia.org/wiki/Fish_(Unix_shell)), which is a ground-up implementation that smooths out the rough edges of the ancient POSIX shell. It is the default shell I use [since about Nov 2020](https://github.com/avindra/dotfiles/commit/bcba0d0c6ba979f4424ec395fad4346407e41e66).
+I use the [Fish](https://fishshell.com/) [shell](https://en.wikipedia.org/wiki/Fish_(Unix_shell)), which is a ground-up [implementation](https://fishshell.com/docs/current/index.html) that smooths out the rough edges of the ancient POSIX shell. It is the default shell I use [since about Nov 2020](https://github.com/avindra/dotfiles/commit/bcba0d0c6ba979f4424ec395fad4346407e41e66).
 
 On MacOS, [changing to certain shells is not permitted](https://github.com/avindra/dotfiles/wiki/MacOS:-Changing-to-%22non-standard%22-shells) by the Apple system.
 
