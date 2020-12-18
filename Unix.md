@@ -24,6 +24,8 @@ Fortunately, there are many good primary sources of information about Unix avail
 * 1985: [The Computer Chronicles: Unix](https://www.youtube.com/watch?v=0DdoGPav3fc)
   * John Mashey, manager from Bell Labs video, is seen again, 3 years later.
   * He moved to [MIPS](https://en.wikipedia.org/wiki/MIPS_Technologies) in the same year of video production.
+* 1993: [The Development of the C Language](http://www.bell-labs.com/usr/dmr/www/chist.pdf)
+  * by Dennis Ritchie, principal creator of C
 * 2003: [Unix: An Oral History](http://www.princeton.edu/~hos/frs122/unixhist/oralhistory.htm)
   * collection of writings from a Princeton University course on the development, ethos, and other topics surrounding Unix
 * 2004: [Languages, Levels, Libraries, and Longevity](https://dl.acm.org/ft_gateway.cfm?id=1039532&ftid=297456&dwn=1)
