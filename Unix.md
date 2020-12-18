@@ -9,6 +9,9 @@ The Unix-style system has been shown to solve problems single-purpose devices, "
 Fortunately, there are many good primary sources of information about Unix available freely online. Here are a few:
 
 * 1976: [The Unix Command Language](https://archive.org/download/the-unix-command-language/the-unix-command-language.pdf) by Ken Thompson ([more info](https://github.com/susam/tucl#combined-pdf))
+* 1978: [The Unix Timesharing System](https://archive.org/details/bstj57-6-1899/mode/2up)
+  * Transcribed to [HTML](https://danluu.com/mcilroy-unix/)
+  * Featured in an August edition of [Bell System Technical Journal (BSTJ)](https://en.wikipedia.org/wiki/Bell_Labs_Technical_Journal).
 * 1982: _The UNIX System_ a 2-part VHS video from Bell Labs, produced by [EWB Productions, Inc.](https://opencorporates.com/companies/us_nj/0100098790). ([Worldcat](http://www.worldcat.org/identities/nc-ewb%20productions%20inc/))
   * [_Making Computers More Productive_](https://www.youtube.com/watch?v=tc4ROCJYbm0)
     * Roughly half-hour length
@@ -21,6 +24,11 @@ Fortunately, there are many good primary sources of information about Unix avail
 * 1985: [The Computer Chronicles: Unix](https://www.youtube.com/watch?v=0DdoGPav3fc)
   * John Mashey, manager from Bell Labs video, is seen again, 3 years later.
   * He moved to [MIPS](https://en.wikipedia.org/wiki/MIPS_Technologies) in the same year of video production.
+* 2003: [Unix: An Oral History](http://www.princeton.edu/~hos/frs122/unixhist/oralhistory.htm)
+  * collection of writings from a Princeton University course on the development, ethos, and other topics surrounding Unix
+* 2004: [Languages, Levels, Libraries, and Longevity](https://dl.acm.org/ft_gateway.cfm?id=1039532&ftid=297456&dwn=1)
+  * written by John Mashey
+  * covers computer language development at Bell Labs
 
 Additionally, there are other old videos from the Bell labs archive. Pertinent to the compute environment are:
 
