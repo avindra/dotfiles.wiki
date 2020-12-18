@@ -18,6 +18,9 @@ Fortunately, there are many good primary sources of information about Unix avail
     * A shorter cut probably aimed at a more general audience
     * Features some new content
 * 1984: [The Unix Programming Environment](https://archive.org/details/UnixProgrammingEnviornment/page/n1/mode/2up) by Kernighan and Rob Pike.
+* 1985: [The Computer Chronicles: Unix](https://www.youtube.com/watch?v=0DdoGPav3fc)
+  * John Mashey, manager from Bell Labs video, is seen again, 3 years later.
+  * He moved to [MIPS](https://en.wikipedia.org/wiki/MIPS_Technologies) in the same year of video production.
 
 Additionally, there are other old videos from the Bell labs archive. Pertinent to the compute environment are:
 
