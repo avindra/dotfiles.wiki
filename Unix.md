@@ -9,7 +9,7 @@ The Unix-style system has been shown to solve problems single-purpose devices, "
 Fortunately, there are many good primary sources of information about Unix available freely online. Here are a few:
 
 * 1976: [The Unix Command Language](https://archive.org/download/the-unix-command-language/the-unix-command-language.pdf) by Ken Thompson ([more info](https://github.com/susam/tucl#combined-pdf))
-* 1982: _The UNIX System_ a 2-part video production from Bell Labs
+* 1982: _The UNIX System_ a 2-part VHS video from Bell Labs, produced by [EWB Productions, Inc.](https://opencorporates.com/companies/us_nj/0100098790). ([Worldcat](http://www.worldcat.org/identities/nc-ewb%20productions%20inc/))
   * [_Making Computers More Productive_](https://www.youtube.com/watch?v=tc4ROCJYbm0)
     * Roughly half-hour length
     * Brian Kernighan explains and demonstrates the pipeline
