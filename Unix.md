@@ -12,6 +12,9 @@ Fortunately, there are many good primary sources of information about Unix avail
 * 1978: [The Unix Timesharing System](https://archive.org/details/bstj57-6-1899/mode/2up)
   * Transcribed to [HTML](https://danluu.com/mcilroy-unix/)
   * Featured in an August edition of [Bell System Technical Journal (BSTJ)](https://en.wikipedia.org/wiki/Bell_Labs_Technical_Journal).
+* 1981: [Computer aids for Writers](https://archive.org/details/sigplan-sigoa-text-manipulation/page/n67/mode/2up) ([ACM](https://dl.acm.org/doi/abs/10.1145/872730.806455?originalServiceName=showPdf))
+  * by Lorinda Cherry
+  * Transcribed to [HTML](https://www.mirbsd.org/htman/i386/manUSD/29.diction.htm), from a MirBSD man page on diction
 * 1982: _The UNIX System_ a 2-part VHS video from Bell Labs, produced by [EWB Productions, Inc.](https://opencorporates.com/companies/us_nj/0100098790). ([Worldcat](http://www.worldcat.org/identities/nc-ewb%20productions%20inc/))
   * [_Making Computers More Productive_](https://www.youtube.com/watch?v=tc4ROCJYbm0)
     * Roughly half-hour length
