@@ -44,3 +44,7 @@ Other references:
 
 * 1985: [Munix, Vol III](https://archive.org/details/h42_PCS_MUNIX_Volume_III/mode/2up)
   * [Munix](https://de.wikipedia.org/wiki/MUNIX), created by [a German company called PCS](https://en.wikipedia.org/wiki/Periphere_Computer_Systeme) based on SystemV Unix. [Hubbard](https://en.wikipedia.org/wiki/Jordan_Hubbard) would go on to help create FreeBSD.
+
+## Source code
+
+Unix was developed before modern SCMs such as Git came about, but it has since been [ported to Git](https://github.com/dspinellis/unix-history-repo/tree/master). The various branches on that repo correspond to various versions of Unix.
