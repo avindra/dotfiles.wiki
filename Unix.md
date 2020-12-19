@@ -38,7 +38,7 @@ Fortunately, there are many good primary sources of information about Unix avail
 * 2003: [Unix: An Oral History](http://www.princeton.edu/~hos/frs122/unixhist/oralhistory.htm)
   * collection of writings from a Princeton University course on the development, ethos, and other topics surrounding Unix
 * 2004: [Languages, Levels, Libraries, and Longevity](https://dl.acm.org/ft_gateway.cfm?id=1039532&ftid=297456&dwn=1)
-  * written by John Mashey
+  * written by [John Mashey](https://twitter.com/johnmashey)
   * covers computer language development at Bell Labs
 
 Additionally, there are other old videos from the Bell labs archive. Pertinent to the compute environment are:
