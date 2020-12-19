@@ -11,7 +11,8 @@ Fortunately, there are many good primary sources of information about Unix avail
 * 1971: [Unix Programmer's Manual](https://www.bell-labs.com/usr/dmr/www/1stEdman.html)
   * first edition before pipes and grep were invented
   * [read more about the early documentation history](https://en.wikipedia.org/wiki/Man_page#History)
-* 1976: [The Unix Command Language](https://archive.org/download/the-unix-command-language/the-unix-command-language.pdf) by Ken Thompson ([more info](https://github.com/susam/tucl#combined-pdf))
+* 1976: [The Unix Command Language](https://archive.org/download/the-unix-command-language/the-unix-command-language.pdf) ([more info](https://github.com/susam/tucl#combined-pdf))
+  * by [Ken Thompson](http://cs.bell-labs.co/who/ken/)
 * 1978: [The Unix Timesharing System](https://archive.org/details/bstj57-6-1899/mode/2up)
   * Transcribed to [HTML](https://danluu.com/mcilroy-unix/)
   * Featured in an August edition of [Bell System Technical Journal (BSTJ)](https://en.wikipedia.org/wiki/Bell_Labs_Technical_Journal).
