@@ -8,6 +8,9 @@ The Unix-style system has been shown to solve problems single-purpose devices, "
 
 Fortunately, there are many good primary sources of information about Unix available freely online. Here are a few:
 
+* 1971: [Unix Programmer's Manual](https://www.bell-labs.com/usr/dmr/www/1stEdman.html)
+  * first edition before pipes and grep were invented
+  * [read more about the early documentation history](https://en.wikipedia.org/wiki/Man_page#History)
 * 1976: [The Unix Command Language](https://archive.org/download/the-unix-command-language/the-unix-command-language.pdf) by Ken Thompson ([more info](https://github.com/susam/tucl#combined-pdf))
 * 1978: [The Unix Timesharing System](https://archive.org/details/bstj57-6-1899/mode/2up)
   * Transcribed to [HTML](https://danluu.com/mcilroy-unix/)
