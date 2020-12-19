@@ -25,7 +25,9 @@ Fortunately, there are many good primary sources of information about Unix avail
     * Dennis Ritchie is briefly seen explaining a few topics, including input/output redirection.
   * [_Making Computers Easier to Use_](https://www.youtube.com/watch?v=XvDZLjaCJuw)
     * A shorter cut probably aimed at a more general audience
-    * Features some new content
+    * Fragments of Kernighan's pipeline explanation are reused
+    * Contains additional explanations not found in the other video
+    * Some employees featured are exclusively seen in this video
 * 1984: [The Unix Programming Environment](https://archive.org/details/UnixProgrammingEnviornment/page/n1/mode/2up) by Kernighan and Rob Pike.
 * 1985: [The Computer Chronicles: Unix](https://www.youtube.com/watch?v=0DdoGPav3fc)
   * John Mashey, manager from Bell Labs video, is seen again, 3 years later.
