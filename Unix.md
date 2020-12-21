@@ -50,7 +50,7 @@ Additionally, here are some related videos on the development and criticism of U
 * 1973: ([YouTube](https://www.youtube.com/watch?v=V9aVOIuKVUc)) [The Holmdel Computer Center, Part 2: Programmer Services](https://techchannel.att.com/playvideo/2012/11/28/AT&T-Archives-Holmdel-Computer-Center-Part-2)
 * 1989: [_The Computer Chronicles: UNIX_](https://archive.org/details/unix_2)
   * 2nd episode on UNIX, 4 years after the first
-  * large segment on a GUI from Sun Microsystems
+  * large segment on GUIs, one from Sun Microsystems and another from HP
 
 ## Related things
 
