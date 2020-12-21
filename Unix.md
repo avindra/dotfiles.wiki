@@ -29,10 +29,13 @@ Fortunately, there are many good primary sources of information about Unix avail
     * Kernighan's pipeline explanation is redone in discrete steps, with intermediate results stored to output files.
     * Contains additional explanations not found in the other video
     * Some employees featured are exclusively seen in this video
-* 1984: [The UNIX Programming Environment](https://archive.org/details/UnixProgrammingEnviornment/page/n1/mode/2up) by Kernighan and Rob Pike.
-* 1985: [The Computer Chronicles: Unix](https://www.youtube.com/watch?v=0DdoGPav3fc)
+* 1984: [The UNIX Programming Environment](https://archive.org/details/UnixProgrammingEnviornment/page/n1/mode/2up)
+  * by Kernighan and Rob Pike.
+* 1985: [_The Computer Chronicles: UNIX_](https://archive.org/details/UNIX1985)
   * John Mashey, manager from Bell Labs video, is seen again, 3 years later.
   * He moved to [MIPS](https://en.wikipedia.org/wiki/MIPS_Technologies) in the same year of video production.
+* 1989: [_The Computer Chronicles: UNIX_](https://archive.org/details/unix_2)
+  * 2nd episode on UNIX, 4 years after the first.
 * 1993: [The Development of the C Language](http://www.bell-labs.com/usr/dmr/www/chist.pdf)
   * by Dennis Ritchie, principal creator of C
 * 2003: [Unix: An Oral History](http://www.princeton.edu/~hos/frs122/unixhist/oralhistory.htm)
