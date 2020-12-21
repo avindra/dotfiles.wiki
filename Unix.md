@@ -54,6 +54,10 @@ Additionally, here are some related videos on the development and criticism of U
 
 ## Related things
 
+* 1961: [CTSS](https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System), an early timesharing system from MIT
+  * first presented in 1962
+* 1969: [Multics](https://en.wikipedia.org/wiki/Multics)
+  * Ken and Dennis were both Multics programmers
 * 1982: ([YouTube](https://www.youtube.com/watch?v=Pr1XXvSaVUQ)) [_BLIT_](https://techchannel.att.com/playvideo/2012/08/27/AT&T-Archives-BLIT-UNIX-GUI).
   * An early Graphical User Interface (GUI) created by Rob Pike and Bart Locanthi for Unix.
 * 1985: [Munix, Vol III](https://archive.org/details/h42_PCS_MUNIX_Volume_III/mode/2up)
