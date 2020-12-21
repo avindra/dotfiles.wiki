@@ -13,7 +13,7 @@ Fortunately, there are many good primary sources of information about Unix avail
   * [read more about the early documentation history](https://en.wikipedia.org/wiki/Man_page#History)
 * 1976: [The Unix Command Language](https://archive.org/download/the-unix-command-language/the-unix-command-language.pdf) ([more info](https://github.com/susam/tucl#combined-pdf))
   * by [Ken Thompson](http://cs.bell-labs.co/who/ken/)
-* 1978: [Unix Time-Sharing System](https://archive.org/details/bstj57-6-1899/mode/2up)
+* 1978: [UNIX Time-Sharing System](https://archive.org/details/bstj57-6-1899/mode/2up)
   * Transcribed to [HTML](https://danluu.com/mcilroy-unix/)
   * Featured in an August edition of [Bell System Technical Journal (BSTJ)](https://en.wikipedia.org/wiki/Bell_Labs_Technical_Journal).
 * 1981: [Computer Aids for Writers](https://archive.org/details/sigplan-sigoa-text-manipulation/page/n67/mode/2up) ([ACM](https://dl.acm.org/doi/abs/10.1145/872730.806455?originalServiceName=showPdf))
