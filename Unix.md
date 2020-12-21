@@ -34,8 +34,6 @@ Fortunately, there are many good primary sources of information about Unix avail
 * 1985: [_The Computer Chronicles: UNIX_](https://archive.org/details/UNIX1985)
   * John Mashey, manager from Bell Labs video, is seen again, 3 years later.
   * He moved to [MIPS](https://en.wikipedia.org/wiki/MIPS_Technologies) in the same year of video production.
-* 1989: [_The Computer Chronicles: UNIX_](https://archive.org/details/unix_2)
-  * 2nd episode on UNIX, 4 years after the first.
 * 1993: [The Development of the C Language](http://www.bell-labs.com/usr/dmr/www/chist.pdf)
   * by Dennis Ritchie, principal creator of C
 * 2003: [Unix: An Oral History](http://www.princeton.edu/~hos/frs122/unixhist/oralhistory.htm)
@@ -44,13 +42,15 @@ Fortunately, there are many good primary sources of information about Unix avail
   * written by [John Mashey](https://twitter.com/johnmashey)
   * covers computer language development at Bell Labs
 
-Additionally, there are other old videos from the Bell labs archive. Pertinent to the compute environment are:
+Additionally, here are some related videos on the development and criticism of Unix.
 
 * 1973: ([YouTube](https://www.youtube.com/watch?v=HMYiktO0D64)) [The Homdel Computer Center, Part 1](https://techchannel.att.com/playvideo/2012/11/28/AT&T-Archives-Holmdel-Computer-Center-Part-1)
   * Computations as a printout on sheet(s) of paper are placed into the user's bin by an attendant
   * [S/370](https://en.wikipedia.org/wiki/IBM_System/370) (later replaced by [S390](https://en.wikipedia.org/wiki/IBM_System/390)) was the main timesharing computer
 * 1973: ([YouTube](https://www.youtube.com/watch?v=V9aVOIuKVUc)) [The Holmdel Computer Center, Part 2: Programmer Services](https://techchannel.att.com/playvideo/2012/11/28/AT&T-Archives-Holmdel-Computer-Center-Part-2)
-
+* 1989: [_The Computer Chronicles: UNIX_](https://archive.org/details/unix_2)
+  * 2nd episode on UNIX, 4 years after the first
+  * large segment on a GUI from Sun Microsystems
 
 ## Related things
 
