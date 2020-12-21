@@ -8,7 +8,7 @@ The Unix-style system has been shown to solve problems single-purpose devices, "
 
 Fortunately, there are many good primary sources of information about Unix available freely online. Here are a few:
 
-* 1971: [Unix Programmer's Manual](https://www.bell-labs.com/usr/dmr/www/1stEdman.html)
+* 1971: [Unix Programmer's Manual (_1st_ ed)](https://www.bell-labs.com/usr/dmr/www/1stEdman.html) ([1983 edition](https://www.livingcomputers.org/UI/UserDocs/Unix-v7-1/UNIX_Programmers_Manual_Seventh_Edition_Vol_2_1983.pdf))
   * by [Ken Thompson](http://cs.bell-labs.co/who/ken/) and Dennis Ritchie
   * first edition before pipes and grep were invented
   * [read more about the early documentation history](https://en.wikipedia.org/wiki/Man_page#History)
