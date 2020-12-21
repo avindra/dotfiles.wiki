@@ -13,10 +13,10 @@ Fortunately, there are many good primary sources of information about Unix avail
   * [read more about the early documentation history](https://en.wikipedia.org/wiki/Man_page#History)
 * 1976: [The Unix Command Language](https://archive.org/download/the-unix-command-language/the-unix-command-language.pdf) ([more info](https://github.com/susam/tucl#combined-pdf))
   * by [Ken Thompson](http://cs.bell-labs.co/who/ken/)
-* 1978: [The Unix Timesharing System](https://archive.org/details/bstj57-6-1899/mode/2up)
+* 1978: [Unix Time-Sharing System](https://archive.org/details/bstj57-6-1899/mode/2up)
   * Transcribed to [HTML](https://danluu.com/mcilroy-unix/)
   * Featured in an August edition of [Bell System Technical Journal (BSTJ)](https://en.wikipedia.org/wiki/Bell_Labs_Technical_Journal).
-* 1981: [Computer aids for Writers](https://archive.org/details/sigplan-sigoa-text-manipulation/page/n67/mode/2up) ([ACM](https://dl.acm.org/doi/abs/10.1145/872730.806455?originalServiceName=showPdf))
+* 1981: [Computer Aids for Writers](https://archive.org/details/sigplan-sigoa-text-manipulation/page/n67/mode/2up) ([ACM](https://dl.acm.org/doi/abs/10.1145/872730.806455?originalServiceName=showPdf))
   * by [Lorinda Cherry](https://www.princeton.edu/~hos/frs122/precis/cherry1.htm)
   * Transcribed to [HTML](https://www.mirbsd.org/htman/i386/manUSD/29.diction.htm), from a MirBSD man page on diction
 * 1982: _The UNIX System_ a 2-part VHS video from Bell Labs, produced by [EWB Productions, Inc.](https://opencorporates.com/companies/us_nj/0100098790). ([Worldcat](http://www.worldcat.org/identities/nc-ewb%20productions%20inc/))
@@ -29,7 +29,7 @@ Fortunately, there are many good primary sources of information about Unix avail
     * Kernighan's pipeline explanation is redone in discrete steps, with intermediate results stored to output files.
     * Contains additional explanations not found in the other video
     * Some employees featured are exclusively seen in this video
-* 1984: [The Unix Programming Environment](https://archive.org/details/UnixProgrammingEnviornment/page/n1/mode/2up) by Kernighan and Rob Pike.
+* 1984: [The UNIX Programming Environment](https://archive.org/details/UnixProgrammingEnviornment/page/n1/mode/2up) by Kernighan and Rob Pike.
 * 1985: [The Computer Chronicles: Unix](https://www.youtube.com/watch?v=0DdoGPav3fc)
   * John Mashey, manager from Bell Labs video, is seen again, 3 years later.
   * He moved to [MIPS](https://en.wikipedia.org/wiki/MIPS_Technologies) in the same year of video production.
