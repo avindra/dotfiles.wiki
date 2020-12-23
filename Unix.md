@@ -32,6 +32,9 @@ Fortunately, there are many good primary sources of information about Unix avail
     * Some employees featured are exclusively seen in this video
 * 1984: [The UNIX Programming Environment](https://archive.org/details/UnixProgrammingEnviornment/page/n1/mode/2up)
   * by Kernighan and Rob Pike.
+* 1984: [Reflections on Trusting Trust](https://www.win.tue.nl/~aeb/linux/hh/thompson/trust.html)
+  * by Ken Thompson
+  * Multi-stage compiler backdoor hack presented at acceptance of an ACM award
 * 1985: [_The Computer Chronicles: UNIX_](https://archive.org/details/UNIX1985)
   * John Mashey, manager from Bell Labs video, is seen again, 3 years later.
   * He moved to [MIPS](https://en.wikipedia.org/wiki/MIPS_Technologies) in the same year of video production.
