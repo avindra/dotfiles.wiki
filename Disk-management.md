@@ -15,3 +15,5 @@ So if I have only a 1TB drive, I would allocate 960GB as XFS.
 Any modern consumer of media from the Internet knows how easy it is to fill up devices. Be smart, don't buy a new device simply because of this problem. Software can help us. But don't fall into the trap of specialized disk cleanup programs, which have trouble keeping up with configs and locations of the myriad of software we use today.
 
 Use [qdirstat](https://github.com/shundhammer/qdirstat), which will help you easily identify and remove unwanted files, which ensures you can use the same drives for an extended period of time (years). If you happen to be a Windows user, the equivalent program is called [windirstat](https://windirstat.net/download.html). Windows users may want to try the bite-sized [diskitude](http://madebyevan.com/diskitude/).
+
+openSUSE has [a page on cleanup strategies](https://en.opensuse.org/SDB:Cleanup_system) for specific tools such as `snapper`, systemd logs, etc.
