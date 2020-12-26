@@ -16,4 +16,8 @@ Any modern consumer of media from the Internet knows how easy it is to fill up d
 
 Use [qdirstat](https://github.com/shundhammer/qdirstat), which will help you easily identify and remove unwanted files, which ensures you can use the same drives for an extended period of time (years). If you happen to be a Windows user, the equivalent program is called [windirstat](https://windirstat.net/download.html). Windows users may want to try the bite-sized [diskitude](http://madebyevan.com/diskitude/).
 
+## openSUSE Cleanup
+
 openSUSE has [a page on cleanup strategies](https://en.opensuse.org/SDB:Cleanup_system) for specific tools such as `snapper`, systemd logs, etc.
+
+If you installed openSUSE Tumbleweed before Aug 6, 2020, you should [migrate your tmpfs setup](https://en.opensuse.org/openSUSE:Tmp_on_tmpfs#openSUSE_Tumbleweed). The distro now uses shared memory for the tmpfs, [as other distros have been doing](https://lists.opensuse.org/opensuse-factory/2020-07/msg00130.html).
