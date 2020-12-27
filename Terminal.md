@@ -1,4 +1,4 @@
-## alacritty
+## :gear: alacritty
 
 I use [alacritty](https://github.com/alacritty/alacritty), a new (2016) emulator written in Rust that targets the GPU for rendering. The color theme is integrated [via a pywal template](https://github.com/avindra/dotfiles/blob/7882a317043f8d7635b6244e1e92b2c6f89d5be4/.config/wal/templates/alacritty.yml#L228-L252) (*rather than [ACE replacement hack](https://github.com/egeesin/alacritty-color-export/blob/master/script.sh#L60)). A workaround is applied so that `CTRL+K` resets the scrollback and data buffer correctly.
 
