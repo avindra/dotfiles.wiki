@@ -31,16 +31,19 @@ The terminal I used for a few years was [rxvt-unicode](http://software.schmorp.d
 
 ## Windows
 
-If you must use Windows, there are a few programs that you should add (in this order):
+If you must use Windows, there are three distinct ways to setup your base development environment:
+
+### Git-for-Windows provided base environment
+
+This route is a good option for developers who want the latest features from `git`, and a well-composed userland-only bootstrap of a unix environment. There is `0` virtualization required for this solution.
 
  * [git for windows](https://github.com/git-for-windows/git/releases/latest) source of coreutils and the core POSIX environment
  * [cmder](https://cmder.net/) (and its base [ConEmu](https://github.com/Maximus5/ConEmu)) are essential for a good console experience on Windows.
    * :information_source: If you installed Git already, then get the `mini` version of cmder to avoid having a  :warning:  duplicate shell toolchain.
 
-
 ### WSL 2.0: accepting a managed environment
 
-Alternatively, you can live inside of a WSL 2.0 environment if your CPU supports virtualization (i.e., use the normal environment with WSL as an intermediate in the substrate, and project it onto [VcXsrv](https://sourceforge.net/projects/vcxsrv/) or comparable). I haven't tried WSL 2.0 yet.
+If your CPU supports virtualization, you can use the _currently_-supported implementation of WSL at Microsoft. I haven't tried WSL 2.0 myself, but I have seen reports that projecting to [VcXsrv](https://sourceforge.net/projects/vcxsrv/) are still working (they have worked since 1.0 days). 
 
 ### WSL 1.0: a landmark achievement
 
