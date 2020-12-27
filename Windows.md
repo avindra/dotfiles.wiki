@@ -2,7 +2,7 @@
 
 ## Packages and applications
 
- * [winget](https://github.com/microsoft/winget-cli), built in to Windows 10.
+ * [winget](https://github.com/microsoft/winget-cli), available for preview since Windows 10 v1709 (build 16299)
    * This is Microsoft's answer to the community-built [chocolatey](https://chocolatey.org/).
  * [SuperPutty](https://github.com/jimradford/superputty) with a little bit of [puTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/) setting tweaking, it is the ultimate for the `ssh` connected terminal users. Users who only connect to linux machines remotely may prefer using SuperPutty exclusively instead of using WSL or Cygwin.
 
