@@ -35,7 +35,7 @@ If you must use Windows, there are three distinct ways to setup your base develo
 
 ### Git-for-Windows provided base environment
 
-This route is a good option for developers who want the latest features from `git`, and a well-composed userland-only bootstrap of a unix environment. There is `0` virtualization required for this solution.
+This route is a good option for developers who are using `git`. It contains a well-composed userland-only bootstrap of a unix environment. There is `0` virtualization required for this solution.
 
  * [git for windows](https://github.com/git-for-windows/git/releases/latest) source of coreutils and the core POSIX environment
  * [cmder](https://cmder.net/) (and its base [ConEmu](https://github.com/Maximus5/ConEmu)) are essential for a good console experience on Windows.
