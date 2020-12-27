@@ -15,7 +15,9 @@ You may want to `chsh -s` to the later bash from Homebrew for newer Bash feature
 
 4. `brew install firefox google-chrome visual-studio-code`
 
-†  MacOS has some of these preinstalled, but often on outdated patchsets (for example, Big Sur still ships with Bash 3 due to a license related legal concern. Bash 5 has been released).
+†  MacOS has some of these preinstalled, but often on outdated patchsets (for example, Big Sur still ships with Bash 3 due to a license related legal concern. Bash 5 has been released). It is likely that this, combined with the overwhelming adoption of OhMyZSH and similar frameworks have led Apple to choose ZSH as the default shell.
+
+By adopting ZSH, they circumvent their legal problem as ZSH has similar modern features comparable to up-to-date Bash releases. As a programmer though, you should wonder why _not_ try something new like [elvish](https://github.com/elves/elvish) or other shells under development? It seems clear from using Fish that there is room for improvement in the shell. Just beware :warning: that On MacOS, [changing to so-called "exotic" shells requires janky workarounds](https://github.com/avindra/dotfiles/wiki/MacOS:-Changing-to-%22non-standard%22-shells).
 
 ## Install window manager (Yabai)
 
