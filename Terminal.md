@@ -31,7 +31,7 @@ The terminal I used for a few years was [rxvt-unicode](http://software.schmorp.d
 
 ## Windows
 
-If you must use Windows, there are three distinct ways to setup your base development environment:
+If you must use Windows, there are three distinct ways to setup your base development environment. You must select one. The best solutions are provided first.
 
 ### Git-for-Windows provided base environment
 
