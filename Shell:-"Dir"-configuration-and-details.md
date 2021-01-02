@@ -36,6 +36,10 @@ Hooks are implemented for both **Bash** and **Fish**.
 
 On development: the code was designed to enable transitioning to other shells, as the core code (`bin/lib/dir`) handles the bulk of the functionality.
 
+## Driller
+
+`dir` now has a driller feature. Use it by passing a directory as the first argument to `dir`. For example, to get a dir picker using your current working directory, run `dir .` The switcher will locate all the shallow subdirectories in the specified folder and present it to you. 
+
 ## Implementation
 
 `bin/lib/dir` is referenced by a shell function named `dir` in the Fish and Bash profiles. The core `bin/lib/dir` generates a directory picker, powered by [fzf](https://github.com/junegunn/fzf). Changing the current directory is generally a concern of the shell, and thus `dir` **MUST** be implemented as a shell function.
