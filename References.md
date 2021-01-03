@@ -22,6 +22,8 @@ Here are some media pertaining to development environments, Unix, or Linux progr
 
 Linux gamers will be interested in the following things:
 
+ * [Wine AppDB](https://appdb.winehq.org/)
+   - has been cataloguing compatibility matrices for years
  * [Valve/Proton issue board](https://github.com/ValveSoftware/Proton/issues)
    - Look up discussions for specific game titles
  * [/r/linux_gaming](https://www.reddit.com/r/linux_gaming/)
