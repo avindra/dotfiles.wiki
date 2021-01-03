@@ -11,7 +11,36 @@ Thank you to my friends and colleagues for sharing (including pair programming) 
 Here are some media pertaining to development environments, Unix, or Linux programs, for various audiences.
 
  * [/r/unixporn](https://www.reddit.com/r/unixporn/) for selection of several gadgets
+ * [/r/vfio](https://www.reddit.com/r/vfio/) for vfio related virtualization techniques 
  * YouTube: [Level1Linux](https://www.youtube.com/channel/UCOWcZ6Wicl-1N34H0zZe38w) coverage on vfio and other cutting edge Linux topics
  * YouTube: [DistroTube](https://www.youtube.com/c/DistroTube/videos) information about a variety of programs
  * YouTube: [Kai Hendry](https://www.youtube.com/user/kaihendry) dwm user, devops focused
  * YouTube: [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA) if you are looking for [i3 settings or sound shell advice](https://github.com/LukeSmithxyz/voidrice), mixed with edgy/cringy alt-Internet-culture, mixed with Henry David Thoreau.
+
+## Gaming
+
+
+Linux gamers will be interested in the following things:
+
+ * [Valve/Proton issue board](https://github.com/ValveSoftware/Proton/issues)
+   - Look up discussions for specific game titles
+ * [/r/linux_gaming](https://www.reddit.com/r/linux_gaming/)
+ * [MyAbandonware](https://www.myabandonware.com/)
+   - Has many old PC games, spanning broadly from 1978 to 2010
+ * [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Home)
+   - Also revelant for Windows gamers
+   - A trove of config locations, FOV overrides and other tweaks for specific games
+
+Gaming platforms with linux-native clients:
+
+ * [lutris](https://github.com/lutris/lutris) (free)
+ * [steam](https://store.steampowered.com/about/) (some free games)
+
+Gamers with a deep software interest should follow:
+
+ * [dxvk](https://github.com/doitsujin/dxvk)
+
+For old games:
+
+ * [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2)
+ * [dxwrapper](https://github.com/elishacloud/dxwrapper)
