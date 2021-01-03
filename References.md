@@ -1,6 +1,6 @@
 Primarily, these dotfiles are built assuming the conventions of a Unix environment.
 
-We all have different solutions for our environments, but there is perennial knowledge in the [primary sources](https://github.com/avindra/unix-info) of Unix. `troff` and other specific programs from Unix have fallen out of ubiquitous use, but many still exist and have been ported to Linux and other in-tree platforms, such as MacOS and various BSD distributions.
+We all have different solutions for our environments, but there is perennial knowledge in the [primary sources](https://avindra.github.io/unix-info/) of Unix. `troff` and other specific programs from Unix have fallen out of ubiquitous use, but many still exist and have been ported to Linux and other in-tree platforms, such as MacOS and various BSD distributions.
 
 For information about more recent programs and development environments, see some of the channels listed below in `Content`.
 
