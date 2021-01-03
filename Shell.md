@@ -39,6 +39,10 @@ An essential for a given shell is to have a pick-list to easily hop between a pa
 
 The `dir` command has now been ported to Fish. See [`dir`](https://github.com/avindra/dotfiles/wiki/Shell:-%22Dir%22-configuration-and-details) page for more info.
 
+### Fish tips
+
+If you were a savvy bash user, you might be looking for a replacement for C-x C-e to edit your command with your favorite text editor.  For not, [Alt+e](https://github.com/fish-shell/fish-shell/issues/1215#issuecomment-422730580) (or `Alt+v`) can be used to this end.
+
 ## :warning:  Bash
 
 I know how to use [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) and some facts about making shell scripts POSIX compliant and portable. Bash is robust and mature shell, but it certainly has quirks. Generally, if one runs into the edge cases where Bash fails, failing StackOverflow research and a bit of effort, you might ultimately move your logic into the codebase of a formal programming language.
