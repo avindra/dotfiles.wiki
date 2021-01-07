@@ -22,7 +22,9 @@ $ zypper --no-refresh install --no-recommends \
   xlockmore \
   playerctl \
 # Got vim fingers?
-  ranger vim
+  ranger vim \
+# reduce load on wolfram/alpha or google for a wide set of basic conversions, and protect your privacy
+  units
 ```
 
 I assume Python is on the system, and so you run:
