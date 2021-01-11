@@ -17,6 +17,14 @@ Here are some media pertaining to development environments, Unix, or Linux progr
  * YouTube: [Kai Hendry](https://www.youtube.com/user/kaihendry) dwm user, devops focused
  * YouTube: [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA) if you are looking for [i3 settings or sound shell advice](https://github.com/LukeSmithxyz/voidrice), mixed with edgy/cringy alt-Internet-culture, mixed with Henry David Thoreau.
 
+[Tablespace.net](http://tablespace.net/index.html) has several useful pointers of reference:
+
+ * [Shell information](http://tablespace.net/papers/shellsheet.html)
+   - Lots of information on base-level shell features
+   - compatibility matrices for various platforms/shells
+ * [Cheatsheets for various Unix platforms](http://tablespace.net/quicksheet/index.html)
+ * [Unix timekeeping](http://tablespace.net/papers/unix_time.html)
+
 ## Gaming
 
 
