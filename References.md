@@ -8,22 +8,27 @@ Thank you to my friends and colleagues for sharing (including pair programming) 
 
 ## Content
 
-Here are some media pertaining to development environments, Unix, or Linux programs, for various audiences.
+Here are various media pertaining to development environments, Unix, or Linux programs, for various audiences.
 
- * [/r/unixporn](https://www.reddit.com/r/unixporn/) for selection of several gadgets
- * [/r/vfio](https://www.reddit.com/r/vfio/) for vfio related virtualization techniques 
- * YouTube: [Level1Linux](https://www.youtube.com/channel/UCOWcZ6Wicl-1N34H0zZe38w) coverage on vfio and other cutting edge Linux topics
- * YouTube: [DistroTube](https://www.youtube.com/c/DistroTube/videos) information about a variety of programs
- * YouTube: [Kai Hendry](https://www.youtube.com/user/kaihendry) dwm user, devops focused
- * YouTube: [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA) if you are looking for [i3 settings or sound shell advice](https://github.com/LukeSmithxyz/voidrice), mixed with edgy/cringy alt-Internet-culture, mixed with Henry David Thoreau.
-
-[Tablespace.net](http://tablespace.net/index.html) has several useful pointers of reference:
+[Tablespace.net](http://tablespace.net/index.html)
 
  * [Shell information](http://tablespace.net/papers/shellsheet.html)
    - Lots of information on base-level shell features
    - compatibility matrices for various platforms/shells
  * [Cheatsheets for various Unix platforms](http://tablespace.net/quicksheet/index.html)
  * [Unix timekeeping](http://tablespace.net/papers/unix_time.html)
+
+Reddit
+
+ * [/r/unixporn](https://www.reddit.com/r/unixporn/) for selection of several gadgets
+ * [/r/vfio](https://www.reddit.com/r/vfio/) for vfio related virtualization techniques
+
+YouTube
+
+ * YouTube: [Level1Linux](https://www.youtube.com/channel/UCOWcZ6Wicl-1N34H0zZe38w) coverage on vfio and other cutting edge Linux topics
+ * YouTube: [DistroTube](https://www.youtube.com/c/DistroTube/videos) information about a variety of programs
+ * YouTube: [Kai Hendry](https://www.youtube.com/user/kaihendry) dwm user, devops focused
+ * YouTube: [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA) if you are looking for [i3 settings or sound shell advice](https://github.com/LukeSmithxyz/voidrice), mixed with edgy/cringy alt-Internet-culture, mixed with Henry David Thoreau.
 
 ## Gaming
 
