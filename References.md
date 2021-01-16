@@ -18,6 +18,15 @@ Here are various media pertaining to development environments, Unix, or Linux pr
  * [Cheatsheets for various Unix platforms](http://tablespace.net/quicksheet/index.html)
  * [Unix timekeeping](http://tablespace.net/papers/unix_time.html)
 
+Presentations
+
+ * [Power Use of Unix](https://www.youtube.com/watch?v=7uwW20odwEk)
+   - overview of unix design philosophy, presented by a user of Unix since 1985 (SysV Unix)
+ * [12 Factor App](https://12factor.net)
+   - contextualized for current/modern industry standards
+   - strongly influenced by the lens of Unix program design
+   - can be adopted piecemeal or wholly
+
 Reddit
 
  * [/r/unixporn](https://www.reddit.com/r/unixporn/) for selection of several gadgets
@@ -34,11 +43,6 @@ YouTube
  * [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA)
    - [i3 settings or sound shell advice / lifehacks](https://github.com/LukeSmithxyz/voidrice)
    - unrelated content about edgy/cringy alt-Internet-culture and linguistics
-
-Presentations
-
- * [Power Use of Unix](https://www.youtube.com/watch?v=7uwW20odwEk)
-   - overview of unix design philosophy, presented by a user of Unix since 1985 (SysV Unix)
 
 ## Gaming
 
