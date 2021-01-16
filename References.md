@@ -35,6 +35,11 @@ YouTube
    - [i3 settings or sound shell advice / lifehacks](https://github.com/LukeSmithxyz/voidrice)
    - unrelated content about edgy/cringy alt-Internet-culture and linguistics
 
+Presentations
+
+ * [Power Use of Unix](https://www.youtube.com/watch?v=7uwW20odwEk)
+   - overview of unix design philosophy, presented by a user of Unix since 1985 (SysV Unix)
+
 ## Gaming
 
 
