@@ -25,10 +25,15 @@ Reddit
 
 YouTube
 
- * YouTube: [Level1Linux](https://www.youtube.com/channel/UCOWcZ6Wicl-1N34H0zZe38w) coverage on vfio and other cutting edge Linux topics
- * YouTube: [DistroTube](https://www.youtube.com/c/DistroTube/videos) information about a variety of programs
- * YouTube: [Kai Hendry](https://www.youtube.com/user/kaihendry) dwm user, devops focused
- * YouTube: [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA) if you are looking for [i3 settings or sound shell advice](https://github.com/LukeSmithxyz/voidrice), mixed with edgy/cringy alt-Internet-culture, mixed with Henry David Thoreau.
+ * [Level1Linux](https://www.youtube.com/channel/UCOWcZ6Wicl-1N34H0zZe38w)
+   - one of the only channels where you will find vfio and other cutting edge Linux topics
+ * [DistroTube](https://www.youtube.com/c/DistroTube/videos)
+   - user who tests many utilities and makes video reviews of them
+ * [Kai Hendry](https://www.youtube.com/user/kaihendry)
+   - dwm user from Singapore who works in devops situations
+ * [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA)
+   - [i3 settings or sound shell advice / lifehacks](https://github.com/LukeSmithxyz/voidrice)
+   - unrelated content about edgy/cringy alt-Internet-culture and linguistics
 
 ## Gaming
 
