@@ -42,7 +42,7 @@ YouTube
    - dwm user from Singapore who works in devops situations
  * [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA)
    - [i3 settings or sound shell advice / lifehacks](https://github.com/LukeSmithxyz/voidrice)
-   - unrelated content about edgy/cringy alt-Internet-culture and linguistics
+   - contains insufferable tinges of alt-right "woke" Internet culture: be warned
 
 ## Gaming
 
