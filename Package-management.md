@@ -2,11 +2,11 @@
 
 openSUSE Tumbleweed is a well rounded rolling release linux distribution. Here are some tips:
 
- * [See "How to Contribute to Factory"](https://en.opensuse.org/openSUSE:How_to_contribute_to_Factory) for specific tips on commands and procedures for moving things along.
  * NVIDIA users beware, for the [Nvidia driver goes through cycles of requiring manual install](https://en.opensuse.org/SDB:NVIDIA_the_hard_way#Install_the_driver). If you need to switch to a short-lived driver for new kernel support, you are SOL if you want standard, regular updates as you are now required to recompile the NVIDIA modules if updates contain a new kernel snapshot.
    * An alternative: prevent kernel updates temporarily by locking the kernel with `zypper al kernel-default`.
       * You can update the rest of your programs normally while the driver makes its way over to the stable release channel.
       * Remember to remove the lock if you use this approach.
+ * If you want to get involved in the management of software repositories, [see "How to Contribute to Factory"](https://en.opensuse.org/openSUSE:How_to_contribute_to_Factory) for specific tips on commands and procedures for moving things along.
 
 ## Zypper
 
