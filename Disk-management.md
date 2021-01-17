@@ -2,7 +2,7 @@
 
 If you're an openSUSE or RedHat user, you are likely using Btrfs for your root filesystem. Good job, you picked a safe, resilient and performant filesystem for your core OS.
 
-ZFS offers most things you find in Btfrs and much more, but it has only been tested well on [illumos](https://illumos.org/). If you never heard of illumos, it is effectively the rebirth of the [SystemV](https://en.wikipedia.org/wiki/UNIX_System_V) Unix or Solaris itself. Linux support is gradually happening with [OpenZFS](https://github.com/openzfs/zfs).
+ZFS offers most things you find in Btfrs and much more, and for a while it was only easily ported to systems like [illumos](https://illumos.org/). If you never heard of illumos, it is effectively the rebirth of the [SystemV](https://en.wikipedia.org/wiki/UNIX_System_V) Unix or Solaris itself. Support for ZFS on Linux is here today with [OpenZFS](https://github.com/openzfs/zfs), which I have yet to test myself.
 
 If you don't need such robust features, XFS is a better filesystem for you and will give you greater performance. The ext*s tend to work and have great compatibility with repartitioning strategies found in [gparted](https://gparted.org/). However, after seeing XFS and how it holds up in production, I feel comfortable using XFS over any ext* filesystem. Just plan it out well, especially if you are using one drive, I would recommend formatting the bulk of it as XFS.
 
