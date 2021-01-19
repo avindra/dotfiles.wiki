@@ -33,12 +33,6 @@ If height is not specified, it defaults to the width (i.e., the aspect ratio is 
 
 The idea is to take bits from `/dev/urandom` (`/dev/random` should be an option) and shove it into a video player. Incidentally, what you see when you do that resembles static noise.
 
-### Dir command
-
-An essential for a given shell is to have a pick-list to easily hop between a particular set of directories.
-
-The `dir` command has now been ported to Fish. See [`dir`](https://github.com/avindra/dotfiles/wiki/Shell:-%22Dir%22-configuration-and-details) page for more info.
-
 ### Fish tips
 
 If you were a savvy bash user, you might be looking for a replacement for C-x C-e to edit your command with your favorite text editor.  For not, [Alt+e](https://github.com/fish-shell/fish-shell/issues/1215#issuecomment-422730580) (or `Alt+v`) can be used to this end.
