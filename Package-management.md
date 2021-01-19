@@ -28,6 +28,8 @@ $ zypper --no-refresh install --no-recommends \
   units
 ```
 
+## Python
+
 I assume Python is on the system, and so you run:
 
 ```bash
@@ -36,4 +38,12 @@ $ pip install --user \
  # pywal is an "auto-ricer" that provides generated color schemes given an input image
  bumblebee-status
  # bumblebee-status is used for the taskbar
+```
+
+## Golang
+
+[dir](https://github.com/avindra/dirp/releases/tag/v0.1) has been ported to a package named `dirp`. The fastest way to get the new binary is:
+
+```sh
+go get -u github.com/avindra/dirp
 ```
