@@ -33,7 +33,7 @@ If you have the [Rust toolchain](https://rustup.rs/) installed, run `cargo insta
  * [kitty](https://github.com/kovidgoyal/kitty): GPU terminal written in Python+C. About as heavy as Alacritty.
  * [LXterminal](https://wiki.lxde.org/en/LXTerminal): good feature set, very configurable (with graphical menus).
  * [cool-retro-term](https://github.com/Swordfish90/cool-retro-term): cool effects for archival purposes. is not the practical choice
- * [hyper](https://github.com/vercel/hyper): JavaScript terminals. Disclosure: I last used version 2 or 1
+ * [hyper](https://github.com/vercel/hyper): JavaScript terminals. Disclosure: I last used version 2 or 1, when vercel was still called zeit
  * [xterm](https://en.wikipedia.org/wiki/Xterm): been around forever, works great
  * [xfce4-terminal](https://wiki.archlinux.org/index.php/Xfce#Terminal_color_themes_or_palettes): Graphical driven config with good support for theming
  * [iTerm2](https://www.iterm2.com/) (_for MacOS_): still a good replacement for vanilla MacOS Terminal
