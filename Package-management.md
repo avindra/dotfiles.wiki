@@ -1,3 +1,27 @@
+# Programs
+
+As I am engaged in software development, I install some of my packages through the package manager of various languages.
+
+## Golang
+
+[dir](https://github.com/avindra/dirp/releases/tag/v0.1) has been ported to a package named `dirp`. The fastest way to get the new binary is:
+
+```sh
+go get -u github.com/avindra/dirp
+```
+
+## Python
+
+I assume Python is on the system, and so you run:
+
+```bash
+$ pip install --user \
+ pywal \
+ # pywal is an "auto-ricer" that provides generated color schemes given an input image
+ bumblebee-status
+ # bumblebee-status is used for the taskbar
+```
+
 ## openSUSE
 
 openSUSE Tumbleweed is a well rounded rolling release linux distribution. Here are some tips:
@@ -26,24 +50,4 @@ $ zypper --no-refresh install --no-recommends \
   ranger vim \
 # reduce load on wolfram/alpha or google for a wide set of basic conversions, and protect your privacy
   units
-```
-
-## Python
-
-I assume Python is on the system, and so you run:
-
-```bash
-$ pip install --user \
- pywal \
- # pywal is an "auto-ricer" that provides generated color schemes given an input image
- bumblebee-status
- # bumblebee-status is used for the taskbar
-```
-
-## Golang
-
-[dir](https://github.com/avindra/dirp/releases/tag/v0.1) has been ported to a package named `dirp`. The fastest way to get the new binary is:
-
-```sh
-go get -u github.com/avindra/dirp
 ```
