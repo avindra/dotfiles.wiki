@@ -1,6 +1,6 @@
 # Programs
 
-Some of my packages are installed through the package manager(s) of various programming languages.
+Some of the required packages are installed through the package manager(s) of various programming languages.
 
 ## Golang
 
