@@ -1,6 +1,6 @@
 # Programs
 
-As I am engaged in software development, I install some of my packages through the package manager of various languages.
+Some of my packages are installed through the package manager(s) of various programming languages.
 
 ## Golang
 
