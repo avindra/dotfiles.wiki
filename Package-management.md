@@ -2,7 +2,7 @@
 
 Some of the required packages are installed through the package manager(s) of various programming languages.
 
-## Golang
+## Go
 
 [dir](https://github.com/avindra/dirp/releases/tag/v0.1) has been ported to a package named `dirp`. The fastest way to get the new binary is:
 
