@@ -18,11 +18,6 @@ Here are various media pertaining to development environments, Unix, or Linux pr
  * [Cheatsheets for various Unix platforms](http://tablespace.net/quicksheet/index.html)
  * [Unix timekeeping](http://tablespace.net/papers/unix_time.html)
 
-Reddit
-
- * [/r/unixporn](https://www.reddit.com/r/unixporn/) for selection of several gadgets
- * [/r/vfio](https://www.reddit.com/r/vfio/) for vfio related virtualization techniques
-
 YouTube
 
  * [Level1Linux](https://www.youtube.com/channel/UCOWcZ6Wicl-1N34H0zZe38w)
@@ -44,6 +39,11 @@ Presentations
  * [Power Use of Unix](https://www.youtube.com/watch?v=7uwW20odwEk)
    - overview of unix design philosophy, presented by a user of Unix since 1985 (SysV Unix)
    - showcases features of the ZSH shell
+
+Reddit
+
+ * [/r/unixporn](https://www.reddit.com/r/unixporn/) for selection of several gadgets
+ * [/r/vfio](https://www.reddit.com/r/vfio/) for vfio related virtualization techniques
 
 ## Gaming
 
