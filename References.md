@@ -26,9 +26,9 @@ YouTube
    - user who tests many utilities and makes video reviews of them
  * [Kai Hendry](https://www.youtube.com/user/kaihendry)
    - dwm user from Singapore who works in devops situations
- * [Luke Smith](https://www.youtube.com/channel/UC2eYFnH61tmytImy1mTYvhA)
-   - [i3 settings or sound shell advice / lifehacks](https://github.com/LukeSmithxyz/voidrice)
-   - contains insufferable tinges of alt-right "woke" Internet culture: be warned
+ * [Luke Smith](https://www.youtube.com/c/LukeSmithxyz/videos?view=0&sort=da)
+   - [i3 settings, sound shell advice and old Unix programs](https://github.com/LukeSmithxyz/voidrice)
+   - See his _early_ videos from 2017 on LaTeX and other typesetting programs
 
 Presentations
 
