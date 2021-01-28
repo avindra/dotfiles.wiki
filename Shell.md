@@ -4,6 +4,8 @@ I use the [Fish](https://fishshell.com/) [shell](https://en.wikipedia.org/wiki/F
 
 :information_source: Why Fish? This shell respects the tradition of the POSIX shell and implements the vast surface of the familiar APIs. In fact, it's parser will throw specific errors at you when it detects legacy shell syntax. From this, we are shown how all of the legacy semantics are encoded into the fish shell. This is a great comfort for any users who are familiar with traditional shells, and contributes greatly to the design of shell interfaces in general.
 
+:information_source: Why Fish? The real answer: it's a productive shell. I have tried the completion features of various shells and I find fish to be the most robust interactive experience.
+
 > :information_source:  Fish is required to use this repo, but you are welcome to use Bash as the profile is still around. 
 
 ### Rooted fish  :fishing_pole_and_fish: 
