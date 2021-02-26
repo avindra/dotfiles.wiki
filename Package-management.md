@@ -32,6 +32,14 @@ openSUSE Tumbleweed is a well rounded rolling release linux distribution. Here a
       * Remember to remove the lock if you use this approach.
  * If you want to get involved in the management of software repositories, [see "How to Contribute to Factory"](https://en.opensuse.org/openSUSE:How_to_contribute_to_Factory) for specific tips on commands and procedures for moving things along.
 
+Sometimes, the driver just needs to be reinstalled after certain kernel updates. That can be done with:
+
+```sh
+sudo zypper in --force `rpm -qa "nvidia-gfx*kmp*"`
+```
+
+<!-- Source: https://www.reddit.com/r/openSUSE/comments/lsbl0t/zypper_dub_breaks_tumbleweed_xorg/goqh54n/ -->
+
 ## Zypper
 
 As an openSUSE user, I use [`zypper`](https://en.opensuse.org/SDB:Zypper_manual#COMMANDS) to install packages.
