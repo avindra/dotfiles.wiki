@@ -16,7 +16,10 @@ Here are various media pertaining to development environments, Unix, or Linux pr
    - Lots of information on base-level shell features
    - compatibility matrices for various platforms/shells
  * [Cheatsheets for various Unix platforms](http://tablespace.net/quicksheet/index.html)
+   * [Unix Beginners QuickSheet](http://tablespace.net/quicksheet/unix-quicksheet.pdf)
+   * [Shell QuickSheet](http://tablespace.net/quicksheet/shell-quicksheet.pdf)
  * [Unix timekeeping](http://tablespace.net/papers/unix_time.html)
+ * ...explore the rest of the site
 
 YouTube
 
