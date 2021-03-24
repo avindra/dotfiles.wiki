@@ -31,7 +31,7 @@ YouTube
    - dwm user from Singapore who works in devops situations
  * [Luke Smith](https://www.youtube.com/c/LukeSmithxyz/videos?view=0&sort=da)
    - [i3 settings, sound shell advice and old Unix programs](https://github.com/LukeSmithxyz/voidrice)
-   - See his _early_ videos from 2017 on LaTeX and other typesetting programs
+   - See his _early_ videos from 2017 on LaTeX, vi and i3
 
 Presentations
 
