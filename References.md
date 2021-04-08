@@ -21,17 +21,20 @@ Here are various media pertaining to development environments, Unix, or Linux pr
  * [Unix timekeeping](http://tablespace.net/papers/unix_time.html)
  * ...explore the rest of the site
 
-YouTube
+People
 
- * [Level1Linux](https://www.youtube.com/channel/UCOWcZ6Wicl-1N34H0zZe38w)
-   - one of the only channels where you will find vfio and other cutting edge Linux topics
- * [DistroTube](https://www.youtube.com/c/DistroTube/videos)
+ * [Wendell](https://level1techs.com/), creator of LevelOne tech network
+   - [Level1Linux](https://www.youtube.com/channel/UCOWcZ6Wicl-1N34H0zZe38w)
+   - one of the only channels where you will find [vfio](https://reddit.com/r/vfio) and other cutting edge Linux topics
+ * Derek Taylor, creator of ([DistroTube](https://www.youtube.com/c/DistroTube/videos))
    - user who tests many utilities and makes video reviews of them
- * [Kai Hendry](https://www.youtube.com/user/kaihendry)
-   - dwm user from Singapore who works in devops situations
- * [Luke Smith](https://www.youtube.com/c/LukeSmithxyz/videos?view=0&sort=da)
+ * [Kai Hendry](https://hendry.iki.fi/) ([YouTube](https://www.youtube.com/user/kaihendry))
+   - dwm user from Singapore who works in devops situations mainly for enterprises
+ * [Luke Smith](https://lukesmith.xyz) ([YouTube](https://www.youtube.com/c/LukeSmithxyz/videos?view=0&sort=da))
    - [i3 settings, sound shell advice and old Unix programs](https://github.com/LukeSmithxyz/voidrice)
    - See his _early_ videos from 2017 on LaTeX, vi and i3
+ * [Xah Lee](http://xahlee.info/index.html) ([YouTube](https://www.youtube.com/channel/UCXEJNKH9I4xsoyUNN3IL96A))
+   - rat's nest of programming, language information
 
 Presentations
 
