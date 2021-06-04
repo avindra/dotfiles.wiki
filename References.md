@@ -1,8 +1,10 @@
 Primarily, these dotfiles are built assuming the conventions of a Unix environment.
 
-We all have different solutions for our environments, but there is perennial knowledge in the [primary sources](https://dra.vin/unix-info/) of Unix. `troff` and other specific programs from Unix have been forgotten amongst modern developers, and replaced with more constrained things Markdown. But many of the original programs still exist and have been ported to Linux and other in-tree platforms, such as MacOS and various BSD distributions.
+We all have different solutions for our environments, but there is perennial knowledge in the [primary sources](https://dra.vin/unix-info/) of Unix. 
 
 For information about more recent programs and development environments, see some of the channels listed below in `Content`.
+
+For further information about computer applications and operating systems, see the [computer section](https://dra.vin/vidya/comp) in my knowledge garden.
 
 Thank you to my friends and colleagues for sharing (including pair programming) various tips and tricks.
 
