@@ -1,27 +1,18 @@
-Primarily, these dotfiles are built assuming the conventions of a Unix environment.
+Primarily, my dotfiles are built assuming the conventions of a UNIX environment.
 
-We all have different solutions for our environments, but there is perennial knowledge in the [primary sources](https://dra.vin/unix-info/) of Unix. 
+I thank friends and colleagues for sharing (including pair programming) various tips and tricks.
 
-For information about more recent programs and development environments, see some of the channels listed below in `Content`.
+For more information, see:
 
-For further information about computer applications and operating systems, see the [computer section](https://dra.vin/vidya/comp) in my knowledge garden.
+ * [Computer info](https://dra.vin/vidya/comp)
+ * [UNIX references](https://dra.vin/vidya/comp/unix.html)
+ * [UNIX info](https://dra.vin/unix-info/)
 
-Thank you to my friends and colleagues for sharing (including pair programming) various tips and tricks.
+## Social media
 
-## Content
+Here is a small collection of media (i.e., creatives, thinkfluencers) pertaining to development environments, Unix, or Linux programs, for various audiences.
 
-Here are various media pertaining to development environments, Unix, or Linux programs, for various audiences.
-
-[Tablespace.net](http://tablespace.net/index.html)
-
- * [Shell information](http://tablespace.net/papers/shellsheet.html)
-   - Lots of information on base-level shell features
-   - compatibility matrices for various platforms/shells
- * [Cheatsheets for various Unix platforms](http://tablespace.net/quicksheet/index.html)
-   * [Unix Beginners QuickSheet](http://tablespace.net/quicksheet/unix-quicksheet.pdf)
-   * [Shell QuickSheet](http://tablespace.net/quicksheet/shell-quicksheet.pdf)
- * [Unix timekeeping](http://tablespace.net/papers/unix_time.html)
- * ...explore the rest of the site
+Check these out if you are interested in recent programs or development environments.
 
 People
 
@@ -34,7 +25,7 @@ People
    - dwm user from Singapore who works in devops situations mainly for enterprises
  * [Luke Smith](https://lukesmith.xyz) ([YouTube](https://www.youtube.com/c/LukeSmithxyz/videos?view=0&sort=da))
    - [i3 settings, sound shell advice and old Unix programs](https://github.com/LukeSmithxyz/voidrice)
-   - See his _early_ videos from 2017 on LaTeX, vi and i3
+   - See videos on LaTeX, vi and i3 (early 2017 period)
  * [Xah Lee](http://xahlee.info/index.html) ([YouTube](https://www.youtube.com/channel/UCXEJNKH9I4xsoyUNN3IL96A))
    - rat's nest of programming, language information
 
@@ -53,32 +44,3 @@ Reddit
  * [/r/unixporn](https://www.reddit.com/r/unixporn/) for selection of several gadgets
  * [/r/vfio](https://www.reddit.com/r/vfio/) for vfio related virtualization techniques
 
-## Gaming
-
-
-Linux gamers will be interested in the following things:
-
- * [Wine AppDB](https://appdb.winehq.org/)
-   - has been cataloguing compatibility matrices for years
- * [Valve/Proton issue board](https://github.com/ValveSoftware/Proton/issues)
-   - Look up discussions for specific game titles
- * [/r/linux_gaming](https://www.reddit.com/r/linux_gaming/)
- * [MyAbandonware](https://www.myabandonware.com/)
-   - Has many old PC games, spanning broadly from 1978 to 2010
- * [PCGamingWiki](https://www.pcgamingwiki.com/wiki/Home)
-   - Also revelant for Windows gamers
-   - A trove of config locations, FOV overrides and other tweaks for specific games
-
-Gaming platforms with linux-native clients:
-
- * [lutris](https://github.com/lutris/lutris) (free)
- * [steam](https://store.steampowered.com/about/) (some free games)
-
-Gamers with a deep software interest should follow:
-
- * [dxvk](https://github.com/doitsujin/dxvk)
-
-For old games:
-
- * [dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2)
- * [dxwrapper](https://github.com/elishacloud/dxwrapper)
