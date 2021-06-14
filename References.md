@@ -31,11 +31,10 @@ People
 
 Presentations
 
- * [12 Factor App](https://12factor.net)
+ * 2017: [12 Factor App](https://12factor.net) by [Adam Wiggins](https://adamwiggins.com/)
    - contextualized for current/modern industry standards
    - strongly influenced by the lens of Unix program design
-   - can be adopted piecemeal or wholly
- * [Power Use of Unix](https://www.youtube.com/watch?v=7uwW20odwEk)
+ * 2013: [Power Use of Unix](https://www.youtube.com/watch?v=7uwW20odwEk) by [Dan North](https://dannorth.net/introducing-bdd/)
    - overview of unix design philosophy, presented by a user of Unix since 1985 (SysV Unix)
    - showcases features of the ZSH shell
 
