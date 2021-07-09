@@ -1,4 +1,4 @@
-Primarily, my dotfiles are built assuming the conventions of a UNIX environment.
+Primarily, my dotfiles are built assuming the conventions of UNIX, followed by Linux and lastly MacOS.
 
 For more information, see:
 
