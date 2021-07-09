@@ -1,7 +1,5 @@
 Primarily, my dotfiles are built assuming the conventions of a UNIX environment.
 
-I thank friends and colleagues for sharing (including pair programming) various tips and tricks.
-
 For more information, see:
 
  * [Computer info](https://dra.vin/vidya/comp)
