@@ -33,10 +33,10 @@ $ zypper --no-refresh install --no-recommends \
   fish alacritty \
 # Note: more compl pkgs may be available via fisher
   ripgrep-fish-completion alacritty-fish-completion \
-  feh fzf \
+  feh fzf starship \
   rofi scrot dunst \
   lightdm picom i3-gaps i3status \
-  xlockmore \
+  xlockmore xdotool \
   playerctl \
 # Got vim fingers?
   ranger vim \
