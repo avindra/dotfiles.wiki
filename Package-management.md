@@ -18,10 +18,8 @@ I assume Python is on the system, and so you run:
 $ pip install --user \
  pywal \
  # pywal is an "auto-ricer" that provides generated color schemes given an input image
- bumblebee-status \
+ bumblebee-status
  # bumblebee-status is used for the taskbar
- ueberzug
- # ueberzug is for image previews in ranger
 ```
 
 ## Zypper
@@ -39,7 +37,7 @@ $ zypper --no-refresh install --no-recommends \
   xlockmore xdotool \
   playerctl \
 # Got vim fingers?
-  ranger vim \
+  ranger w3m-inline-image vim \
 # reduce load on wolfram/alpha or google for a wide set of basic conversions, and protect your privacy
   units
 ```
