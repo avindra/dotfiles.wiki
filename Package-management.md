@@ -4,11 +4,9 @@ Some of the required packages are installed through the package manager(s) of va
 
 ## Go
 
-[dir](https://github.com/avindra/dirp/releases/tag/0.1) has been ported to a package named [`dirp`](https://github.com/avindra/dirp/wiki). The fastest way to get the new binary is:
+[dir](https://github.com/avindra/dirp/releases/tag/0.1) has been ported to a package named [`dirp`](https://github.com/avindra/dirp/wiki).
 
-```sh
-go get -u github.com/avindra/dirp
-```
+It can be installed using [a variety of methods](https://github.com/avindra/dirp/wiki/Installation).
 
 ## Python
 
