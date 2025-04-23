@@ -29,8 +29,8 @@ $ zypper --no-refresh install --no-recommends \
   fish alacritty \
 # Note: more compl pkgs may be available via fisher
   ripgrep-fish-completion alacritty-fish-completion \
-  feh fzf starship \
-  rofi scrot dunst \
+  which fzf starship \
+  rofi flameshot dunst feh \
   lightdm picom i3-gaps i3status \
   xlockmore xdotool \
   playerctl \
