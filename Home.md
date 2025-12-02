@@ -10,7 +10,7 @@ See the sidebar for information about this desktop environment.
 
 A modern, complete developer environment can boot with less than 600MB in 2020.
 
-Note: I cheated for a better screenshot by using xterm instead of alacritty.
+Note: I cheated for a better screenshot by using xterm.
 
 ![a](https://i.imgur.com/K1k9vdD.jpg)
 
