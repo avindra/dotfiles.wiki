@@ -29,13 +29,22 @@ $ zypper --no-refresh install --no-recommends \
   fish alacritty \
 # Note: more compl pkgs may be available via fisher
   ripgrep-fish-completion alacritty-fish-completion \
-  which fzf starship \
+  which fzf \
   rofi flameshot dunst feh \
-  lightdm picom i3-gaps i3status \
-  xlockmore xdotool \
   playerctl \
 # Got vim fingers?
   ranger w3m-inline-image vim \
 # reduce load on wolfram/alpha or google for a wide set of basic conversions, and protect your privacy
   units
+```
+
+X11
+```bash
+$ zypper --no-refresh install --no-recommends \
+  xlockmore xdotool \
+```
+
+Wayland
+```bash
+$ zypper --no-refresh install --no-recommends \
 ```
