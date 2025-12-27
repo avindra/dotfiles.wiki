@@ -26,9 +26,7 @@ As an [openSUSE](https://dra.vin/vidya/comp/suselinux.html) user, I use `zypper`
 
 ```bash
 $ zypper --no-refresh install --no-recommends \
-  fish alacritty \
-# Note: more compl pkgs may be available via fisher
-  ripgrep-fish-completion alacritty-fish-completion \
+  fish kitty \
   which fzf \
   rofi flameshot dunst feh \
   playerctl \
@@ -42,9 +40,13 @@ X11
 ```bash
 $ zypper --no-refresh install --no-recommends \
   xlockmore xdotool \
+  lightdm picom i3-gaps i3status
 ```
 
 Wayland
 ```bash
 $ zypper --no-refresh install --no-recommends \
+  wl-clipboard \
+  waybar \
+  hyprland hyprpaper
 ```
