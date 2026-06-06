@@ -52,13 +52,3 @@ As an interface for the shell, Bash is a good practical choice as it is covers a
 Formally, I stop using Bash after 2020 because software easy to port and containerize and thus knowing specific legacy shells bears less relevance than it did before the following: virtualization, containers (Docker) and finally cross-compile capable toolchains, which seems like the final nail in the coffin.
 
 The Fish shell is a robust and friendly shell, and shares the good parts. And it's error reporter tells you how to convert your legacy shell semantics to the "fish"-native approach, which does end up looking cleaner when all is said and done.
-
-## PS1
-
-[Starship](https://github.com/starship/starship) is a recently popular, modular (Rust) PS1 generator, with modules for many popular languages and build tools.
-
-To install to the home `bin` directory:
-
-```bash
-curl -fsSL https://starship.rs/install.sh | bash  -s -- -b $HOME/bin
-```
