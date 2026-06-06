@@ -26,8 +26,8 @@ As an [openSUSE](https://dra.vin/vidya/comp/suselinux.html) user, I use `zypper`
 
 ```bash
 $ zypper --no-refresh install --no-recommends \
-  fish kitty \
-  which fzf \
+  fish fzf kitty \
+  procps-uptime which \
   rofi flameshot dunst feh \
   playerctl \
 # Got vim fingers?
