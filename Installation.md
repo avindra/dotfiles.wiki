@@ -18,9 +18,9 @@ git fetch
 git checkout -f -t origin/src
 ```
 
-:warning:  Note: Beyond this, there are some `_setup*` functions that need to be called at least one time manually (i.e., during the setup).
-
 :information_source: After the repo is cloned, most things should already be working. Be sure to see [Package management](https://github.com/avindra/dotfiles/wiki/Package-management) next to find out what software is required.
+
+⚠️ To setup the `PATH` for `fish`, call `_setup_fish` from a `bash` session.
 
 ## Upgrades
 
