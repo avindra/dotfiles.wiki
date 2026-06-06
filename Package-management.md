@@ -20,6 +20,8 @@ $ pip install --user \
  # bumblebee-status is used for the taskbar
 ```
 
+ℹ️ `bumblebee-status` is only used with i3 on X11.
+
 ## Zypper
 
 As an [openSUSE](https://dra.vin/vidya/comp/suselinux.html) user, I use `zypper` to install packages.
