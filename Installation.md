@@ -11,6 +11,8 @@ git init
 git remote add origin git@github.com:avindra/dotfiles.git
 git fetch
 
+# or use the keyless (but slower) https://github.com/avindra/dotfiles.git
+
 # The -f flag will overwrite ALL files
 # this is good because it makes doing updates OR full resets very easy
 git checkout -f -t origin/src
