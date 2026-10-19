@@ -42,7 +42,7 @@ X11
 ```bash
 $ zypper --no-refresh install --no-recommends \
   xlockmore xdotool \
-  lightdm picom i3-gaps i3status
+  lightdm picom i3 i3status
 ```
 
 Wayland
