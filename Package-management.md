@@ -28,7 +28,7 @@ As an [openSUSE](https://dra.vin/vidya/comp/suselinux.html) user, I use `zypper`
 
 ```bash
 $ zypper --no-refresh install --no-recommends \
-  fish fzf kitty \
+  fish fzf fd kitty \
   procps-uptime which \
   rofi flameshot dunst feh \
   playerctl \
