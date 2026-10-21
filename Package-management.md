@@ -48,7 +48,7 @@ $ zypper --no-refresh install --no-recommends \
 Wayland
 ```bash
 $ zypper --no-refresh install --no-recommends \
-  wl-clipboard \
+  wl-clipboard rwpspread \
   waybar \
   hyprland hyprpaper
 ```
