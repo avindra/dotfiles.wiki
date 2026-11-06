@@ -28,9 +28,9 @@ As an [openSUSE](https://dra.vin/vidya/comp/suselinux.html) user, I use `zypper`
 
 ```bash
 $ zypper --no-refresh install --no-recommends \
-  fish fzf fd kitty \
+  fish fzf fd kitty jq \
   procps-uptime which bat \
-  rofi flameshot dunst feh \
+  rofi flameshot dunst \
   playerctl \
 # Got vim fingers?
   ranger w3m-inline-image vim \
@@ -41,7 +41,7 @@ $ zypper --no-refresh install --no-recommends \
 X11
 ```bash
 $ zypper --no-refresh install --no-recommends \
-  xlockmore xdotool \
+  xlockmore xdotool feh \
   lightdm picom i3 i3status
 ```
 
